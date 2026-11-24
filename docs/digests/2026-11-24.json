@@ -1,0 +1,155 @@
+{
+ "date": "2026-11-24",
+ "period": "2026-11-17 to 2026-11-24",
+ "total": 7,
+ "topic_order": [
+  "MBE Growth of Superconductors",
+  "Superconductor-Semiconductor Interfaces",
+  "Nanowire Selective Area and Template-Assisted Growth",
+  "Nanofabrication and Cleanroom Processes",
+  "Germanium and Sn-Ge Epitaxy",
+  "Planar Josephson Junctions",
+  "Single Junction and Sn-Based Devices",
+  "Josephson and Proximity Effects",
+  "Majorana and Topological Superconductivity",
+  "Altermagnets and Novel Heterostructures",
+  "Watched authors"
+ ],
+ "topics": {
+  "MBE Growth of Superconductors": [
+   {
+    "id": "arxiv:2611.28238",
+    "title": "Metal to Semiconductor Transition in Niobium Sulfoselenide Alloy Films by Compositional Control",
+    "authors": "Tinsae Alem, Abir Hasan, Jordan A. Hachtel, Kory Burns, Nikhil Shukla, Stephen McDonnell",
+    "abstract": "Transition metal dichalcogenides (TMDs) have garnered significant interest due to their tunable bandgaps, optical anisotropy, and mechanical flexibility. This study explores the relationship between stoichiometry, structural phase, and electronic transport in niobium sulfoselenide (NbSxSe2-x) thin films. In this study, low-dimensional TMD films were grown with molecular beam epitaxy (MBE) to investigate the effects of varying chalcogen (sulfur and selenium) content in NbSxSe2-x alloys. We focus on tuning electrical resistivity along with the transition from metallic-to-semiconducting behavior through compositional control. These MBE grown films were characterized using in-vacuo x-ray photoelectron spectroscopy (XPS) to analyze the chemical composition. Electrical resistivity of the films and their temperature coefficient of resistance (TCR) were extracted to determine their metallic and semiconducting behavior. Our results show that increasing sulfur content induces a transition from metallic to semiconducting behavior in NbSe2, accompanied by a rise in resistivity. This work highlights the potential for compositional tuning of TMDs for applications in tunable nanoelectronics.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.28238v1",
+    "published": "2026-11-20",
+    "score": 4,
+    "matched": [
+     "molecular beam epitaxy",
+     "resist"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ],
+  "Nanowire Selective Area and Template-Assisted Growth": [
+   {
+    "id": "arxiv:2611.28927",
+    "title": "Tuning of superconducting and physical properties of Mo$_{1-x}$Si$_x$ thin films for Superconducting Nanowire Single-Photon Detector Applications",
+    "authors": "Oleh V. Zraichenko, Oleksandr O. Leha, Sergei V. Bengus, Valerii Yu. Lyakhno",
+    "abstract": "We investigate the normal-state electrical properties of ultrathin amorphous Mo$_{1-x}$Si$_x$ films deposited by DC magnetron co-sputtering over a broad range of compositions and thicknesses. Films with Si contents of $x = 0.14$ to $0.5$ were deposited on Si/SiO$_2$ and Si/Si$_3$N$_4$ substrates (monocrystalline Si with SiO$_2$ and S$_3$N$_4$ buffer layers respectfully); X-ray diffraction confirms an amorphous structure across the full composition range, while X-ray reflectometry is used to verify film thicknesses. The room-temperature sheet resistance ranges from 110 to 1990 $\u03a9/\\square$, corresponding to resistivities of 125-478 $\u03bc\u03a9\\cdot$cm. The sheet resistance generally increases with increasing Si content and decreasing film thickness, although the coupled variation of composition and thickness limits the quantitative separation of these effects. Additional measurements on thicker reference films show superconducting transition temperatures between 5.2 and 7.7 K, with $T_c$ decreasing monotonically at higher Si contents. A comparison of films on different substrate types shows no systematic difference between Si/SiO$_2$ and Si/Si$_3$N$_4$, while films on Al$_2$O$_3$ exhibit elevated sheet resistance at the lower thicknesses. These results characterize the accessible parameter space of our deposition process and provide a basis for the selection of film stoichiometry for detector fabrication.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.28927v1",
+    "published": "2026-11-21",
+    "score": 5,
+    "matched": [
+     "nanowire",
+     "resist"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ],
+  "Josephson and Proximity Effects": [
+   {
+    "id": "arxiv:2611.28627",
+    "title": "A High-Frequency Flux-Driven DC-SQUID Threshold Detector at the Single-Microwave-Photon Energy Scale: A Numerical Feasibility Study",
+    "authors": "M. Y. Wang, Y. Q. Chai, S. N. Wang, L. F. Wei",
+    "abstract": "In our recent work (Phys. Rev. B \\textbf{113}, 224503 (2026)), we showed numerically that rapidly sweeping the bias current of a current-biased Josephson junction threshold detector (CBJJ-JTD) drives it out of equilibrium. This substantially reduces the effect of thermal noise on microwave detection and may enable threshold detection near the energy of a single microwave photon. The scheme requires very low damping ($\u03b2\\leq 10^{-4}$) and a very fast bias-current sweep ($v/\u03b2\\geq 1$), both of which are difficult to achieve with available junctions and low-pass-filtered cryogenic measurement lines. Here we propose a more experimentally accessible nonequilibrium threshold detector based on a high-frequency flux-driven direct-current superconducting quantum interference device (DC-SQUID) and investigate it by numerically solving the resistively and capacitively shunted junction (RCSJ) equations. The applied flux drives a circulating supercurrent and sustains nonequilibrium phase dynamics throughout the bias-current sweep, removing the need for a fast sweep or for transient oscillations set by the initial phase. Using typical experimental device parameters, we calculate switching-current distributions (SCDs) with and without a microwave input for both driven and undriven SQUIDs. We quantify detection performance using receiver operating characteristic (ROC) curves and their area under the curve (AUC). The simulations show that high-frequency flux drive reduces the impact of thermal noise and enables statistical discrimination of weak microwave pulses at the single-photon energy scale. We also numerically estimate detector characteristics such as phase selectivity and dynamic range.",
+    "source": "arXiv",
+    "category": "cond-mat.supr-con",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.28627v1",
+    "published": "2026-11-21",
+    "score": 11,
+    "matched": [
+     "resist",
+     "josephson junction",
+     "squid",
+     "supercurrent",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2611.28313",
+    "title": "Oscillatory superconducting proximity effects in a buried Pt interlayer detected by FMR",
+    "authors": "L. Peridon, T. Courtois, S. A Hussain, J. B. Tjernshaugen, J. Linder, S. ElMeligy, B. \u00dajfalussy, K. Dumesnil, S. Mangin, S. Petit-Watelot, C. Ciccarelli, T. Hauet",
+    "abstract": "We investigate superconducting proximity effects in NbN/Pt/Py and NbN/Cu/Py trilayers using broadband ferromagnetic resonance (FMR). The reduction of the spin-pumping contribution to the Py damping below the superconducting transition temperature (Tc) is used to probe the superconducting correlations and electronic density of state in the buried metallic interlayer. For a Cu interlayer, the damping reduction remains finite up to at least 20 nm, in agreement with the large coherence length above 100nm in Cu. In contrast, the damping reduction for a Pt interlayer exhibits a non-monotonic thickness dependence and is fully suppressed above 5 nm. Using the quasiclassical theory, we are able to explain the oscillation in damping reduction below Tc with the coexistence of superconducting and magnetic proximity effects in Pt, which generates oscillations of the superconducting order parameter and electronic density of state in the exchange-splitted Pt interlayer. Our results establish spin-pumping damping as a sensitive probe of superconducting proximity effects in buried metallic layers.",
+    "source": "arXiv",
+    "category": "cond-mat.supr-con",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.28313v1",
+    "published": "2026-11-20",
+    "score": 8,
+    "matched": [
+     "proximity effect",
+     "magnetic proximity"
+    ],
+    "watched": [],
+    "featured": true
+   }
+  ],
+  "Altermagnets and Novel Heterostructures": [
+   {
+    "id": "arxiv:2611.28504",
+    "title": "Interstitial Magnetoelectricity in Altermagnetic Electrides",
+    "authors": "Yue Li, Shibo Fang, Jianhua Wang, Qiang Li, Weizhen Meng, Haiyu Meng, Xiong-Xiong Xue, Jianfeng Wang, Yi Du, Jing Lu, Yee Sin Ang",
+    "abstract": "Electrides and altermagnets are two distinct yet intriguing classes of quantum materials, characterized by interstitial anionic electrons and nonrelativistic spin splitting, respectively. The recent prediction of Stoner-instability-driven altermagnetic electride provides a natural bridge between these two fields. Here, we investigate the magnetoelectric response and its related spin-polarized transport in the altermagnetic electride Zr$_2$N monolayer. Using the tight-binding Hubbard model and first-principles calculations, we find that the electric field can break the magnetic compensation between the two interstitial anionic electrons, inducing a finite net magnetization and giving rise to an interstitial electron mediated magnetoelectric response. The magnetoelectric response is further demonstrated through the electrical control of spin conductivity. Our results reveal a magnetoelectric effect in altermagnetic electrides, paving a way towards electride-based spintronic devices.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.28504v1",
+    "published": "2026-11-21",
+    "score": 16,
+    "matched": [
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "doi:10.1103/m3hc-w3kt",
+    "title": "Tunable phonon-driven magnon spin currents in altermagnets",
+    "authors": "Sofie Helene Ursin, Mathias Kl\u00e4ui, Kjetil M. D. Hals",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/m3hc-w3kt",
+    "published": "2026-11-20",
+    "score": 8,
+    "matched": [
+     "altermagnet"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "doi:10.1103/twmq-m3n7",
+    "title": "Metamagnetism driven magnetocaloric crossover with exchange bias in Eu 2 CoRuO 6",
+    "authors": "Amitava Ghosh, Dipak Mazumdar, Rajashri R. Urkude, Shubham Patil, Aswin Kumar Burma, Biplab Ghosh, Koushik Pal, Chanchal Sow",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/twmq-m3n7",
+    "published": "2026-11-17",
+    "score": 4,
+    "matched": [
+     "biAs"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ]
+ }
+}
