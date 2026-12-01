@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "period": "2026-11-24 to 2026-12-01",
- "total": 55,
+ "total": 59,
  "topic_order": [
   "MBE Growth of Superconductors",
   "Superconductor-Semiconductor Interfaces",
@@ -568,6 +568,23 @@
     "featured": false
    },
    {
+    "id": "arxiv:2611.41128",
+    "title": "Chirality-induced spin and orbital Rashba-Edelstein effects in twisted van der Waals materials",
+    "authors": "Sebastian Perez-Patricio, Zhiren He, Roxana Mitzaye Del Castillo Vazquez, Jagoda Slawinska",
+    "abstract": "Van der Waals materials provide ways to control spin-momentum locking and charge-to-spin conversion via crystal symmetry. Using group theory analysis and Slater-Koster calculations, we show that twisted bilayers host unexpected spin textures, including symmetry-protected parallel spin-momentum locking along high-symmetry lines, independent of twist angle and constituent materials. We further demonstrate an unconventional Rashba-Edelstein effect (REE), with spin accumulation parallel to the charge current that changes sign upon reversing the twist angle, reflecting the change in chirality and resembling chirality-induced spin selectivity. The orbital REE exhibits similar magnitude and energy dependence, extending the recently proposed chirality-induced orbital selectivity to twisted materials. Density functional theory calculations for representative bilayers, including AgI and WSe$_2$, support our findings across different Bravais lattices. These results establish twisting as a means to realize chirality-dependent spin and orbital responses in van der Waals materials.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.41128v1",
+    "published": "2026-11-30",
+    "score": 4,
+    "matched": [
+     "rashba"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
     "id": "arxiv:2611.38226",
     "title": "Interplay between superconductivity and magnetization in strongly coupled disordered SF junctions",
     "authors": "A. V. Levin, P. M. Ostrovsky",
@@ -605,6 +622,43 @@
    }
   ],
   "Majorana and Topological Superconductivity": [
+   {
+    "id": "arxiv:2611.40790",
+    "title": "Tunable Majorana corner modes in a quantum spin Hall superconductor heterostructure overlaid with magnetic meron textures",
+    "authors": "Ohidul Alam, Bhairab Mondal, Arijit Saha, Ashis K. Nandy",
+    "abstract": "We propose a tunable platform for realizing two dimensional second order topological superconductivity (SOTSC) in a quantum spin Hall insulator superconductor heterostructure coupled to noncollinear magnetic textures. The system consists of a d-wave superconducting substrate, a quantum spin Hall layer, and a magnetic layer hosting meron antimeron pairs or isolated merons and antimerons. Treating the superconducting order self consistently within an extended Hubbard model and solving the Bogoliubov de Gennes equations, we show that the d-wave pairing remains finite, although spatially modulated, over a broad range of exchange coupling, staggered mass, and spin orbit coupling. For a meron antimeron pair lattice, the quasiparticle spectrum exhibits two exchange driven gap closings that separate three phases: a SOTSC phase with eight Majorana corner modes (MCMs), a second phase with four MCMs, and a topologically trivial gapped superconducting phase. Isolated merons display qualitatively similar higher-order topological phases. An effective low-energy edge theory attributes the tunability of their number to the competition between exchange induced and d-wave superconducting edge masses, whose relative strengths are modified self consistently by the magnetic texture. For comparison, a proximitized s-wave superconductor supports four MCMs but does not exhibit a tunable change in their number. Our results establish meronic spin textures as a route toward controlling multiple MCMs in hybrid quantum materials.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.40790v1",
+    "published": "2026-11-30",
+    "score": 14,
+    "matched": [
+     "heterostructure",
+     "majorana",
+     "topological superconduct"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2611.41036",
+    "title": "Dissipation fingerprints of chiral topological superconductors",
+    "authors": "Hailong Li, Qing Yan, Hua Jiang, X. C. Xie",
+    "abstract": "Chiral topological superconductors (TSCs) in two dimensions are predicted to host chiral Majorana edge modes, yet their unambiguous experimental identification remains a major challenge. The half-quantized electrical conductance plateau was long considered a potential signature, but recent findings that trivial phases can mimic this behavior have cast doubt on its validity. Here, we show that spatially resolved energy dissipation serves as a robust fingerprint to resolve this ambiguity. Contrary to conventional superconductors where dissipation arises from vortex motion, we demonstrate that even static vortices in chiral TSCs induce measurable edge-state dissipation via inelastic scattering with vortex core states. By analyzing hybrid quantum anomalous Hall--TSC junctions, we find that while phases with Chern numbers $N=0, 1, 2$ all exhibit identical half-quantized electrical conductance, they present distinct spatial dissipation profiles that can help identify the chiral Majorana modes. As a complementary consistency check, we show that the intrinsic transverse thermal Hall response remains quantized in an ideal chiral-edge geometry. Together, our results establish dissipation imaging as a conceptually distinct approach to probing chiral topological superconductivity.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.41036v1",
+    "published": "2026-11-30",
+    "score": 12,
+    "matched": [
+     "majorana",
+     "topological superconduct"
+    ],
+    "watched": [],
+    "featured": true
+   },
    {
     "id": "arxiv:2611.32988",
     "title": "Topological Anderson Superconductor in Landau Levels",
@@ -680,6 +734,28 @@
   ],
   "Altermagnets and Novel Heterostructures": [
    {
+    "id": "arxiv:2611.40484",
+    "title": "Spin-Polarized Majorana Modes from Andreev Confinement in an Altermagnetic Strip",
+    "authors": "Yang-Yang Li, Song-Bo Zhang",
+    "abstract": "We exploit $d$-wave altermagnetic spin splitting to realize spin-polarized Majorana zero modes through Andreev confinement on a topological-insulator surface with proximity-induced superconductivity. Beneath a finite-width altermagnetic strip, the $d$-wave exchange field shifts the transverse momenta of particle- and hole-like states in opposite directions, allowing subgap quasiparticles to propagate while the surrounding surface remains fully gapped. Repeated Andreev reflection at the strip boundaries confines these quasiparticles, giving rise to quasi-one-dimensional Andreev bands. We derive their quantization condition and show that varying the altermagnetic strength or the orientation of the $d$-wave spin-splitting pattern drives successive transitions between trivial and topological superconducting phases, with the latter hosting one Majorana mode at each strip end. The two modes have opposite spin polarizations, and their localization length depends on the distance to the phase boundaries. The Majorana end states also exhibit distinct transverse spin-density profiles across successive topological regions, evolving from a single peak to multiple peaks.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.40484v1",
+    "published": "2026-11-30",
+    "score": 34,
+    "matched": [
+     "proximity-induced",
+     "andreev reflection",
+     "majorana",
+     "topological superconduct",
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
     "id": "doi:10.1103/297j-h9rq",
     "title": "Altermagnetic spin splitting and anomalous Hall responses in rare-earth hexagonal antimonides",
     "authors": "Chanchal K. Barman, Alessio Filippetti, Fabio Bernardini",
@@ -689,6 +765,24 @@
     "kind": "journal",
     "url": "https://doi.org/10.1103/297j-h9rq",
     "published": "2026-11-30",
+    "score": 16,
+    "matched": [
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2611.40096",
+    "title": "Strong Altermagnetic Spin Splitting and How It Arises from Nonmagnetic Atoms",
+    "authors": "Jonathan P. Mock, Wells Hero, Colin Lange, Rodrigo Jaeschke-Ubiergo, Jairo Sinova, Artem Abanov",
+    "abstract": "Altermagnets exhibit simultaneously zero net magnetization and nonrelativistic spin splitting, allowed by their altermagnetic crystal spin symmetry. However, the strength of the altermagnetic spin splitting (AMSS) is determined by the specific material properties. Here, we provide an understanding of and guidance on how to identify the relevant spin-dependent hoppings that give rise to AMSS. We demonstrate this by identifying a minimal model with altermagnetic crystal spin symmetry, which counterintuitively gives a fully spin-degenerate band structure. This provides the starting point to identify the relevant sources of AMSS by enabling various hopping channels. A visual understanding of this result is that, when the hopping paths connecting sites within a spin sublattice have the nonmagnetic crystal symmetry, they do not contribute to AMSS. Conversely, when these hopping paths are related between sublattices by the altermagnetic compensating spin symmetries, they give rise to AMSS. This insight allows us to create a systematic algorithm which identifies these paths from the crystal structure through the Green's function expansion of the tight-binding Hamiltonian. The algorithm recovers the paths identified visually in our models and agrees with previous findings on specific materials. We propose this algorithm as a tool to identify material classes that can lead to large AMSS.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.40096v1",
+    "published": "2026-11-29",
     "score": 16,
     "matched": [
      "altermagnet",
@@ -801,6 +895,42 @@
     "score": 13,
     "matched": [
      "spin-orbit coupling",
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2611.40938",
+    "title": "Emergent room-temperature $d$-wave altermagnetism in antiferromagnetic superlattices",
+    "authors": "Ersoy \u015ea\u015f\u0131o\u011flu, B\u00f6rge G\u00f6bel, Paul R. Rei\u00dfmann, Ingrid Mertig, Samir Lounis",
+    "abstract": "Robust $d$-wave altermagnets with ordering temperatures above room temperature remain scarce. Here, we show that $d$-wave altermagnetism can be engineered from conventional spin-degenerate antiferromagnets through chemical symmetry lowering in short-period superlattices. Combining symmetry analysis, a minimal tight-binding model, and first-principles calculations, we demonstrate that periodic stacking of chemically distinct but structurally compatible constituents removes the symmetry protecting spin degeneracy while retaining the $\\mathcal{C}_{4}\\mathcal{T}$ relation underlying the $d$-wave momentum dependence. We realize this mechanism in 111-, 122-, and Heusler-based superlattices, obtaining nonrelativistic spin splittings of up to $261$~meV without spin--orbit coupling or net magnetization. The splitting is strongly tunable by chemical composition, magnetic stacking, and superlattice period. Calculated exchange interactions and N\u00e9el temperatures establish magnetic order above room temperature, while the magnon spectra exhibit corresponding altermagnetic spin splitting. These results establish crystalline superlattices as a versatile route to room-temperature $d$-wave altermagnetism.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.40938v1",
+    "published": "2026-11-30",
+    "score": 12,
+    "matched": [
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2611.39637",
+    "title": "Bulk $g$-wave altermagnetism induced mode selectivity in skyrmion tubes",
+    "authors": "Yuchi Yang, Yusheng Hou",
+    "abstract": "Altermagnetic skyrmions have attracted interest in spintronics for their symmetry-dependent shapes and motion. Although skyrmions in $d$-wave altermagnets have been studied, the formation of skyrmions in bulk $g$-wave altermagnets remains unclear. Using a frustrated atomistic spin model, we find skyrmion tubes in bulk $g$-wave altermagnets are distinct from their $d$-wave counterparts. The $g$-wave symmetry has no effect on their static configurations and energies, which are consistent with those of the corresponding antiferromagnetic model without altermagnetism. Its influence instead emerges in the energy curvature. Indeed, the altermagnetism selectively modifies the curvature, with the selectivity embodied in both the tube axis and in-plane angular structure. For the former, the $g$-wave contribution to the Hessian vanishes at the axial nodes, $q_zc=0,\u03c0$, and allows modifications only away from these nodes, revealing an out-of-plane signature of altermagnetism in the skyrmion modes. For the latter, the $g$-wave symmetry acting on a mode component of angular order $m$ selectively produces components of orders $m\\pm3$, while the breathing-like mode offers an obvious manifestation in its threefold deformation. These features of selectivity also extend to dynamic eigenmodes. Our results provide a comprehensive framework for understanding bulk $g$-wave altermagnetic skyrmion tubes, offering new insights into the $g$-wave altermagnetic symmetry.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.39637v1",
+    "published": "2026-11-29",
+    "score": 12,
+    "matched": [
      "altermagnet",
      "altermagnetic"
     ],
@@ -959,57 +1089,6 @@
     "matched": [
      "parity",
      "altermagnet"
-    ],
-    "watched": [],
-    "featured": false
-   },
-   {
-    "id": "arxiv:2611.36887",
-    "title": "Decoupling Bias Position and Timing in Metadynamics",
-    "authors": "Konstantin Stracke, David M. Huang, Jack D. Evans",
-    "abstract": "Metadynamics deposits biases at the instantaneous collective variable (CV) position at fixed intervals, so the bias tracks the dynamics rather than the underlying landscape. We decouple bias position and timing using two approaches: Mean-CV deposits at the interval-averaged position and Arc-Length per unit path length in CV space. For a water bend that oscillates faster than it thermalizes, conventional metadynamics overweights turning points, whereas Arc-Length removes this residence-time weighting and Mean-CV fills the well center early. More broadly, decoupling where and when hills are added opens a new avenue for discrete biasing.",
-    "source": "arXiv",
-    "category": "cond-mat.mtrl-sci",
-    "kind": "arxiv",
-    "url": "https://arxiv.org/abs/2611.36887v1",
-    "published": "2026-11-27",
-    "score": 4,
-    "matched": [
-     "biAs"
-    ],
-    "watched": [],
-    "featured": false
-   },
-   {
-    "id": "arxiv:2611.35406",
-    "title": "Dynamic Competition of Negative Bias Temperature Instability Mechanisms and Anomalous Recovery Overshoot in HfOx/AlOx-Gated InOx FETs",
-    "authors": "Zih-Hao Dai, Kazuki Ishiyama, Xuanhedong Gao, Chia-Tsong Chen, Toshifumi Irisawa, Tatsuro Maeda, Mitsuru Takenaka, Kasidit Toprasertpong",
-    "abstract": "The complex mechanisms of negative bias temperature instability (NBTI) and recovery overshoot in ultrathin InOx field-effect transistors with SiO2 and HfOx/AlOx gate dielectrics are investigated. A HfOx/AlOx-gated device exhibits positive threshold-voltage shifts during NBTI, whereas a SiO2-gated reference device, in which the dielectric nonideality is suppressed, exhibits negative shifts under the same channel electrostatic conditions. This comparison supports competing positive and negative contributions from dielectric electron trapping and channel defect charging, respectively. During recovery at zero gate bias, the threshold voltage of the HfOx/AlOx-gated devices moves beyond its initial value, producing a negative overshoot. Increased HfOx thickness substantially increases the positive shift during NBTI while negative overshoots remain comparable, further supporting the dielectric and channel contributions. The negative recovery overshoot can be explained by the coexistence of the dielectric charge trapping, which causes a positive shift but relaxes faster, and channel defect charging, which causes a persistent negative shift.",
-    "source": "arXiv",
-    "category": "physics.app-ph",
-    "kind": "arxiv",
-    "url": "https://arxiv.org/abs/2611.35406v1",
-    "published": "2026-11-26",
-    "score": 4,
-    "matched": [
-     "biAs"
-    ],
-    "watched": [],
-    "featured": false
-   },
-   {
-    "id": "arxiv:2611.32146",
-    "title": "Emission regimes and characteristic energy scales in reverse-biased 4H-SiC Schottky barriers: unified field-emission formulas and energy-dependent tunneling effective mass",
-    "authors": "Tetsuo Hatakeyama",
-    "abstract": "Reverse leakage in 4H-SiC Schottky barrier diodes is analyzed using a current integral with Fermi-Dirac supply and WKB transmission. The ratio of the interface field to a critical field $F_c$ sets the depth of the thermionic-field-emission (TFE) saddle point. The Airy energy distinguishes the thermionic-tunneling crossover, the validity of the TFE formula, and the TFE/field-emission (FE) boundary, which generalizes to $c_1 k_B T \\approx 1$ for arbitrary barrier shapes. Closed-form FE and TFE expressions are given for triangular and quadratic barriers; for the latter, the Padovani-Stratton formulas give 1.4-7.9 times (FE, $10^{19}$ cm$^{-3}$) and 2.5-3.6 times (TFE, low-doped layers, 300-433 K) the WKB current, whereas the present expressions agree within 15% and 2%. Applied to Ti/4H-SiC data (30-160 \u00b0C, 50-950 V), an energy-dependent tunneling mass from the complex band structure reduces the residual from 0.17 to 0.11-0.12 dex; it can be implemented in device simulation via the Franz two-band dispersion.",
-    "source": "arXiv",
-    "category": "physics.app-ph",
-    "kind": "arxiv",
-    "url": "https://arxiv.org/abs/2611.32146v1",
-    "published": "2026-11-24",
-    "score": 4,
-    "matched": [
-     "biAs"
     ],
     "watched": [],
     "featured": false
