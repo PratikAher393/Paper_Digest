@@ -1,7 +1,7 @@
 {
  "date": "2026-12-01",
  "period": "2026-11-24 to 2026-12-01",
- "total": 59,
+ "total": 63,
  "topic_order": [
   "MBE Growth of Superconductors",
   "Superconductor-Semiconductor Interfaces",
@@ -74,6 +74,23 @@
     ],
     "watched": [],
     "featured": true
+   },
+   {
+    "id": "doi:10.1063/5.0352544",
+    "title": "Enhancement of electrical transport properties and thermoelectric power factor of GaSb single crystals by In doping",
+    "authors": "Yu Zhao, Li Chen, Nan Zhou, Lanxin Liu, Yuxiang Yao, Ranran Zhang, Xiaoguang Zhu, Wenhai Song, Xuan Luo, Yuping Sun",
+    "abstract": "Ga1\u2212xInxSb possesses unique properties and potential application values, attracting widespread research attention. Nevertheless, intrinsic defects in GaSb single crystals lead to low carrier mobility, severely restricting their applications in electronic and optoelectronic devices. Herein, Ga1\u2212xInxSb (0\u2264x\u22640.23) single crystals were successfully grown by the self-flux method. The Hall effect and Seebeck coefficient measurements indicate that In doping effectively modulates the dominant carrier type (from p-type to n-type). Notably, the p- and n-type doped samples exhibit room-temperature Hall mobilities of 711 and 2685 cm2 V\u22121 s\u22121, which are 1.5 and 5.9 times higher than that of pristine GaSb, respectively. Correspondingly, their power factors reach 549 and 610 \u03bcW m\u22121 K\u22122 at 300 K, approximately 2.2 and 2.4 times the values of undoped GaSb. In doping is verified to remarkably optimize the electrical transport properties and thermoelectric power factor of pristine GaSb single crystals, and n-type samples exhibit more permanent advantages than p-type ones. Furthermore, the variation in transport properties with In content is governed by the interplay of defect compensation, carrier scattering, phonon scattering, and alloy scattering. This study provides a valuable reference for the development of Ga1\u2212xInxSb single crystal materials.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0352544",
+    "published": "2026-11-30",
+    "score": 6,
+    "matched": [
+     "gasb"
+    ],
+    "watched": [],
+    "featured": false
    },
    {
     "id": "arxiv:2611.38138",
@@ -443,6 +460,27 @@
     "featured": true
    },
    {
+    "id": "doi:10.1063/5.0361050",
+    "title": "Enhanced critical current density in a two-dimensional superconductor/magnet heterostructure",
+    "authors": "Shengsheng Lin, Yuhao Li, Luhao Liu, Fucong Fei, Takashi Taniguchi, Kenji Watanabe, Fengqi Song, Songlin Li, Yi Shi, Zaiyao Fei",
+    "abstract": "Superconductivity and magnetism are typically competing quantum phases, yet their interfacial coupling in van der Waals heterostructures can produce diverse proximity effects. Here, we investigate the magnetic proximity effects in atomically thin NbSe2 interfaced with the ferromagnetic insulator CrBr3. Compared with pristine NbSe2, the heterostructure exhibits a reduced superconducting transition temperature and upper critical field, but an enhanced zero-field critical current density. The enhancement is accompanied by a sharper superconducting-to-resistive transition and a wider current\u2013voltage hysteresis, and it is progressively suppressed by increasing temperature or magnetic field. Magnetoresistance measurements also reveal hysteresis with switching boundaries matching those observed in the current\u2013voltage characteristics, indicating a common superconducting origin. Together with control measurements ruling out simple heating and weak-link scenarios, these observations are consistent with enhanced vortex pinning in the CrBr3-covered region. Our results demonstrate that magnetic proximity can simultaneously suppress superconductivity and improve vortex-limited transport in two-dimensional superconductor/magnet heterostructures.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0361050",
+    "published": "2026-11-30",
+    "score": 10,
+    "matched": [
+     "heterostructure",
+     "resist",
+     "proximity effect",
+     "critical current",
+     "magnetic proximity"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
     "id": "arxiv:2611.37325",
     "title": "Two-Cooper-pair Josephson junction from Cooper-pair splitting",
     "authors": "Pei-Hao Fu, Luca Chirolli",
@@ -585,6 +623,23 @@
     "featured": false
    },
    {
+    "id": "doi:10.1063/5.0320950",
+    "title": "Tuning Rashba effects and work function in FAPbI3 via PEA-based surface passivation",
+    "authors": "Muhammad Tahir, Xiangxiang Feng, Fawad Aslam, Faisal Nawaz, Muhammad Rafiq, Samia Osman Hamid Mohammad, Waqas Khan, Junliang Yang",
+    "abstract": "Hybrid organic\u2013inorganic perovskites are promising single-photon sources due to their bright ground state; first-principles calculations reveal how phenyl-ethyl-ammonium (PEA)-based ligands tune passivation, electronic, spin, and optoelectronic properties of FAPbI3. Partial density of states confirms formamidinium-vacancy passivation, while surface functional groups modulate the work function (WF): electron-donating ligands (4m-PEA and MO-PEA) reduce it via negative dipoles, whereas electron-withdrawing ligands (COOH-PEA, NO2-PEA, and CN-PEA) increase it via positive dipoles. Spin\u2013orbit coupling induces Rashba splitting, strongest for CN, NO2, and 4m, and weakest for COOH and MO, with notable effects in the pristine slab and COOH after interstitials. Migration barriers further tune the electronic structure, with the slab causing the largest work function shift. Optically, NO2 and COOH enhance absorption, CN reduces it due to the widened bandgap, and 4m shows the strongest donor-type absorption; NO2 exceeds the pristine slab after interstitials. These findings highlight how surface passivation and structural distortions modulate electronic properties and Rashba splitting for tunable perovskite optoelectronics.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0320950",
+    "published": "2026-11-30",
+    "score": 4,
+    "matched": [
+     "rashba"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
     "id": "arxiv:2611.38226",
     "title": "Interplay between superconductivity and magnetization in strongly coupled disordered SF junctions",
     "authors": "A. V. Levin, P. M. Ostrovsky",
@@ -622,6 +677,24 @@
    }
   ],
   "Majorana and Topological Superconductivity": [
+   {
+    "id": "doi:10.1103/s43w-9cf9",
+    "title": "Phase-resolved tests of Majorana contact structure in a multiterminal Josephson junction",
+    "authors": "Chongdan Ren, Minglei Sun",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/s43w-9cf9",
+    "published": "2026-12-01",
+    "score": 14,
+    "matched": [
+     "josephson junction",
+     "majorana"
+    ],
+    "watched": [],
+    "featured": true
+   },
    {
     "id": "arxiv:2611.40790",
     "title": "Tunable Majorana corner modes in a quantum spin Hall superconductor heterostructure overlaid with magnetic meron textures",
@@ -774,6 +847,24 @@
     "featured": true
    },
    {
+    "id": "arxiv:2611.41821",
+    "title": "Spin-selective tunneling in altermagnetic quantum dots",
+    "authors": "Andrea Maiani, Simon Wozny, Jos\u00e9 Carlos Abadillo-Uriel, Alberto Cortijo, Ram\u00f3n Aguado, Rub\u00e9n Seoane Souto",
+    "abstract": "Spin-based electronic devices rely on the generation and manipulation of spin-polarized currents, where spin selectivity is a key ingredient. In this work, we demonstrate that a quantum dot (QD) defined in an altermagnet acts as an ideal spin-selective element: the two spins are confined differently, which results in unequal tunnel amplitudes to the leads. Unlike ferromagnets, QDs in altermagnets allow for an electrical tuning of the spin splitting and spin selectivity through gates controlling the confining potential. The spin-dependent transmissions produce current steps of unequal height, providing a direct measure of spin selectivity. These effects persist in the presence of Coulomb interactions and spin--orbit coupling, which additionally enables coherent pseudospin rotations. These results establish altermagnetic QDs as versatile building blocks for gate-controlled spintronics and as sensitive probes for altermagnetism at the nanoscale.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2611.41821v1",
+    "published": "2026-11-30",
+    "score": 16,
+    "matched": [
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
     "id": "arxiv:2611.40096",
     "title": "Strong Altermagnetic Spin Splitting and How It Arises from Nonmagnetic Atoms",
     "authors": "Jonathan P. Mock, Wells Hero, Colin Lange, Rodrigo Jaeschke-Ubiergo, Jairo Sinova, Artem Abanov",
@@ -878,6 +969,25 @@
     "matched": [
      "altermagnet",
      "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "doi:10.1103/wmpz-2b5c",
+    "title": "Symmetry-Based Transport Criterion and Robust Design for RuO 2 -Type Altermagnets",
+    "authors": "Zhaoqing Li, Yi Liu, Yizheng Wu, Zhe Yuan",
+    "abstract": "Altermagnetism combines vanishing net magnetization with momentum-dependent spin splitting, enabling spin-transport functionalities without ferromagnetism. Although rutile RuO 2 has been proposed as a d -wave altermagnet, its magnetic ground state remains highly controversial. Moreover, existing transport verifications suffer from severe ambiguity due to the entanglement of spin-splitting effects and time-reversal-even spin-Hall contributions. Here, we introduce a two-pronged strategy to break the current verification impasse. First, we establish a definitive, symmetry-based transport criterion: by identifying specific crystallographic geometries where the spin-Hall background is strictly forbidden, we provide a zero-background window for unambiguous altermagnetic detection. Concurrently, to bypass the uncertain bulk energetics, we propose the RuO 2 / MnO 2 superlattice as a prototypical platform to robustly enforce the d -wave altermagnetic order via interfacial magnetic proximity. Within this platform, symmetry-resolved spin-transport analysis reveals unconventional responses, including collinear spin currents enabling field-free magnetization switching and sizable spin-polarized charge currents. By combining a universal transport criterion with a robustly engineered material platform, our work transcends the debates over bulk properties, providing an actionable, definitive experimental roadmap for verifying d -wave altermagnetism.",
+    "source": "Physical Review Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/wmpz-2b5c",
+    "published": "2026-12-01",
+    "score": 14,
+    "matched": [
+     "altermagnet",
+     "altermagnetic",
+     "magnetic proximity"
     ],
     "watched": [],
     "featured": true
@@ -1053,42 +1163,6 @@
     "score": 6,
     "matched": [
      "bismuth monolayer"
-    ],
-    "watched": [],
-    "featured": false
-   },
-   {
-    "id": "arxiv:2611.34513",
-    "title": "Magnetic Reconfiguration Controls Spin Splitting and Spin-Orbit-Coupled Responses in Compensated Magnets",
-    "authors": "Yongqian Zhu, Lu Liu, Xiaobing Chen, Tong Zou, Yuntian Liu, Zehao Ji, Qihang Liu",
-    "abstract": "Compensated magnets provide a versatile platform for spin-dependent electronic and transport phenomena. Here, we show that magnetic reconfiguration, i.e., selective reversal of local moments without changing the underlying crystal structure, can profoundly transform the nonrelativistic spin splitting and spin-orbit-coupled responses of spin-degenerate antiferromagnets (AFMs), altermagnets (AMs), and compensated ferrimagnets (cFIMs). Strikingly, magnetic configurations with nearly degenerate energies can exhibit qualitatively different spin-split band structures and anomalous Hall responses, allowing a small magnetic-energy scale to produce large changes in physical properties. Combining tight-binding models, oriented spin space group analysis, and first-principles calculations, we demonstrate that converting an AM configuration into cFIM states activates staggered onsite-potential contributions to spin splitting, complementing the anisotropic-hopping mechanism of AMs and removing symmetry-enforced degeneracies. Moreover, cFIM symmetry permits an anomalous Hall response at first order in spin-orbit coupling, in contrast to the higher-order or orientation-constrained responses of corresponding AM states. We demonstrate this regime in Mn2Mo3O8, one of 12 cFIM candidates identified in the MAGNDATA database, and further demonstrate its generality by designing cFIMs from collinear AFMs, exemplified by MnGeO3 and Co2Mo3O8. Our results establish magnetic reconfiguration as a powerful symmetry-guided strategy for dramatically reshaping electronic and transport responses in compensated magnets.",
-    "source": "arXiv",
-    "category": "cond-mat.mtrl-sci",
-    "kind": "arxiv",
-    "url": "https://arxiv.org/abs/2611.34513v1",
-    "published": "2026-11-25",
-    "score": 5,
-    "matched": [
-     "spin-orbit coupling",
-     "altermagnet"
-    ],
-    "watched": [],
-    "featured": false
-   },
-   {
-    "id": "doi:10.1103/dsld-zty2",
-    "title": "Magnetic axial and Dirac (polar) multipoles on a cubic diamond structure",
-    "authors": "S. W. Lovesey, D. D. Khalyavin",
-    "abstract": "We study magnetic multipoles on lattices that descend from a cubic diamond structure using a symmetry informed method. They include axial (parity-even) and polar (Dirac) quadrupoles and octupoles on two different magnetic lattices, one centrosymmetric and one polar. The signature absence of (2, 2, 2)-type Bragg reflections from axial entities on a cubic diamond structure is preserved for both low-symmetry magnetic lattices. Collinear magnetic order is established by time-reversal invariance, and body-center antitranslation. A nonlinear magnetoelectric effect is allowed by the polar symmetry, and any kind of axial effect is forbidden in the centrosymmetric symmetry. The piezomagnetic effect and altermagnetism are forbidden by both magnetic symmetries. A realization of the lattice symmetries is afforded by the compound EuTi 2 Al 20 that has a cubic diamond parent structure. Ruderman-Kittel-Kasuya-Yoshida interactions apparently quell magnetic frustration and install long-range magnetic order of Eu axial dipoles below a temperature \u22483.3 K [M. Kawamata , ]. The signature absence condition for the diamond structure is replaced by Dirac multipoles of d-and f-atomic states at europium positions, and they are different in the centrosymmetric and polar lattices.",
-    "source": "Physical Review B",
-    "category": "",
-    "kind": "journal",
-    "url": "https://doi.org/10.1103/dsld-zty2",
-    "published": "2026-11-25",
-    "score": 5,
-    "matched": [
-     "parity",
-     "altermagnet"
     ],
     "watched": [],
     "featured": false
