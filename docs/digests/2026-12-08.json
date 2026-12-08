@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
  "period": "2026-12-01 to 2026-12-08",
- "total": 63,
+ "total": 67,
  "topic_order": [
   "MBE Growth of Superconductors",
   "Superconductor-Semiconductor Interfaces",
@@ -455,6 +455,27 @@
   ],
   "Josephson and Proximity Effects": [
    {
+    "id": "arxiv:2612.10985",
+    "title": "Disentangling geometric contributions to critical current oscillations in ring-shaped Josephson junction arrays",
+    "authors": "Daan H. Wielens, Sietse B. Reintsema, Tjerk S. Reintsema, Guido Wiersma, Martijn Lankhorst, Carlos M. M. Ros\u00e1rio, Chuan Li, Alexander Brinkman",
+    "abstract": "Ring-shaped Josephson junction arrays can be used as interferometric devices to detect fractional charges which are coupled to vortices at the interface with a topological insulator due to axion electrodynamics. In our previous work [Nanotechnology, 32, 435001 (2021)] we demonstrated how vortices occupying the central hole of the array lead to an additional low-field modulation of the critical current as a function of the applied magnetic field. The device fabrication with topological flakes hampered the detection of many oscillation periods which are required to disentangle topological and trivial oscillations. In this work, we fabricate Josephson junction arrays of different sizes on deposited thin films of the topological insulator and thin films of gold as a reference material. We carefully investigate oscillations in different magnetic field regimes and attribute them to the different geometric areas of our samples. While the devices do not show signs of any topological signals, the results provide a framework for the analysis of complex-shaped Josephson junction array devices.",
+    "source": "arXiv",
+    "category": "cond-mat.supr-con",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.10985v1",
+    "published": "2026-12-07",
+    "score": 15,
+    "matched": [
+     "device fabrication",
+     "josephson junction array",
+     "josephson junction",
+     "critical current",
+     "topological insulator"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
     "id": "arxiv:2612.06396",
     "title": "Spectroscopic signature of $4\u03c0$-periodicity in Quantum Spin Hall topological Josephson junctions",
     "authors": "Andrea Richaud, Edoardo Latini, Fabrizio Dolcini, Alessandro Crippa, Fausto Rossi",
@@ -659,6 +680,23 @@
     "featured": false
    },
    {
+    "id": "doi:10.1103/46sd-2p6t",
+    "title": "Control of the Rashba-Edelstein effect via sliding ferroelectricity in bilayer systems",
+    "authors": "Binchang Zhou, Pan Zhou, Baoru Pan, Yuzhong Hu, Songmin Liu, Lizhong Sun",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/46sd-2p6t",
+    "published": "2026-12-08",
+    "score": 4,
+    "matched": [
+     "rashba"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
     "id": "arxiv:2612.07800",
     "title": "Symmetry-based $k\\cdot p$ theory of Rashba spin splitting and its field tunability in monolayer BiTeI",
     "authors": "Josep Mas i Garcia, Jorge Cervantes-Villanueva, Alejandro Molina-S\u00e1nchez, Alberto Garc\u00eda-Crist\u00f3bal",
@@ -712,6 +750,27 @@
      "josephson junction",
      "majorana",
      "topological superconduct",
+     "altermagnet"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.11006",
+    "title": "N\u00e9el-vector control of Majorana edge modes and transport in altermagnet-superconductor hybrids",
+    "authors": "Dawid Bugajewski, Tomasz Dietl, Jakub Tworzyd\u0142o",
+    "abstract": "Altermagnet-superconductor hybrids are promising platforms for realizing Majorana edge modes without an external magnetic field because they combine spin-split electronic bands with zero net magnetization. We investigate how the orientation of the N\u00e9el vector $\\mathbf{N}$ affects the topological edge states of a two-dimensional d-wave altermagnet with anisotropic hopping, Rashba spin-orbit coupling, and proximity-induced s-wave superconductivity. Rotating the N\u00e9el vector can reverse the chirality of one zero-momentum Majorana edge mode and create an additional particle-hole-related pair of zero-energy crossings at finite momentum. This boundary reconstruction changes the number of zero-energy edge crossings in the ribbon from two to four while the bulk remains gapped and its Chern number is unchanged. We identify corresponding signatures in the ballistic thermal and electrical conductances, including a crossover between the one- and two-channel thermal scales, a strongly directional electrical response, and Fabry-P\u00e9rot-type oscillations as functions of the N\u00e9el-vector orientation. These results establish the N\u00e9el vector as a control parameter for Majorana edge modes in altermagnet-superconductor hybrids and provide transport signatures of the boundary reconstruction.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.11006v1",
+    "published": "2026-12-07",
+    "score": 22,
+    "matched": [
+     "proximity-induced",
+     "rashba",
+     "spin-orbit coupling",
+     "majorana",
      "altermagnet"
     ],
     "watched": [],
@@ -793,6 +852,23 @@
     "score": 10,
     "matched": [
      "nanowire",
+     "majorana"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "doi:10.1103/jtqv-t3zk",
+    "title": "Assessing Majorana states and qubits through quantum capacitance",
+    "authors": "Rodrigo A. Dourado, Ram\u00f3n Aguado, Jeroen Danon, Martin Leijnse, Rub\u00e9n Seoane Souto",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/jtqv-t3zk",
+    "published": "2026-12-08",
+    "score": 8,
+    "matched": [
      "majorana"
     ],
     "watched": [],
