@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
  "period": "2026-12-01 to 2026-12-08",
- "total": 60,
+ "total": 63,
  "topic_order": [
   "MBE Growth of Superconductors",
   "Superconductor-Semiconductor Interfaces",
@@ -623,6 +623,24 @@
     "featured": false
    },
    {
+    "id": "arxiv:2612.09173",
+    "title": "Magnon-driven spin-flip transitions in a ferromagnetic insulator/superconductor hybrid",
+    "authors": "Yaroslav V. Turkin, Pavel L. Alekseev, Nataliya G. Pugach",
+    "abstract": "We theoretically predict that a strong magnetic proximity effect in a bilayer formed by an s-wave superconductor and a ferromagnetic insulator can induce a noticeable blockade of energy transfer from the precessing magnet to the superconductor. This blockade occurs when the magnon energy is comparable to the magnitude of the superconducting spectrum gap. Our self-consistent Keldysh-Usadel calculations predict a minimum in the power transferred to the superconductor relative to its normal-state value. To explain this minimum, we resolve the individual transitions underlying the peaks in the superconducting corrections to the transverse spin and spin-current susceptibilities. We show that the blockade originates in a series of magnon-driven spin-flip transitions through the subgap quasiparticle states that form the zero-energy peak in the interfacial density of states. These transitions drive a triplet spin current back toward the magnet, partially offsetting spin injection. We show how this effect can be detected in a ferromagnetic resonance experiment by measuring the narrowing of the resonance line in the superconducting state.",
+    "source": "arXiv",
+    "category": "cond-mat.supr-con",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.09173v1",
+    "published": "2026-12-05",
+    "score": 5,
+    "matched": [
+     "proximity effect",
+     "magnetic proximity"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
     "id": "arxiv:2612.07903",
     "title": "Orbital Rashba-Edelstein effect in helical chains: Geometry and orbital hybridization",
     "authors": "Raymond J. Valencia, Kevin J. U. Vidarte, Tatiana G. Rappoport",
@@ -700,6 +718,29 @@
     "featured": true
    },
    {
+    "id": "arxiv:2612.09367",
+    "title": "Supercurrent Confined to Edges in Bulk-Conducting SnTe(111) Films",
+    "authors": "Xiaoda Liu, Bomin Zhang, Hongtao Rong, Yufei Zhao, Zi-Jie Yan, Annie G. Wang, Zhiyuan Xi, Pu Xiao, Ke Wang, Chao-Xing Liu, Binghai Yan, Cui-Zu Chang",
+    "abstract": "Topological insulator (TI)-superconductor hybrid structures provide a promising route for exploring topological superconductivity and Majorana physics. However, isolating superconducting edge channels from residual bulk conduction typically requires fine-tuning of the Fermi level into a narrow topological gap. In this work, we use molecular beam epitaxy to grow SnTe(111) films with controlled thicknesses on InP(111)A substrates and fabricate Josephson junction (JJ) devices. JJ devices based on 10-bilayer SnTe(111) films exhibit a supercurrent confined to edges despite a conducting bulk. The supercurrent is carried by two 1D channels that form an intrinsic superconducting quantum interference device. This edge-confined supercurrent is highly resilient to magnetic fields, persisting up to 0.8 T out of plane and 6 T in plane. Moreover, under an out-of-plane magnetic field, the corresponding supercurrent interference exhibits a skewed current-phase relation and a Josephson diode effect. By combining angle-resolved photoemission spectroscopy, first-principles calculations, and Josephson interferometry, we show that helical edge states persist more than 100 meV away from the charge-neutral point. Despite the coexistence of edge and bulk states, the spin-momentum-locked nature of the helical edge states enables a much longer coherence length than that of the bulk channels, thereby leading to a dominant edge supercurrent. This work establishes a gate-free and magnetic-field-resilient platform for exploring topological superconductivity and Majorana physics over a broad energy window, well exceeding that of previous TI-superconductor hybrid structures.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.09367v1",
+    "published": "2026-12-06",
+    "score": 20,
+    "matched": [
+     "molecular beam epitaxy",
+     "current-phase relation",
+     "josephson junction",
+     "supercurrent",
+     "majorana",
+     "topological superconduct",
+     "topological insulator"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
     "id": "arxiv:2612.06877",
     "title": "Supercurrent limits and Majorana localization near a Lifshitz point",
     "authors": "Tigran A. Sedrakyan, Ke Wang",
@@ -756,6 +797,24 @@
     ],
     "watched": [],
     "featured": true
+   },
+   {
+    "id": "arxiv:2612.09043",
+    "title": "Imaging the Superconducting Gap Sign via Spin-Resolved Tunneling around a Single Magnetic Atom",
+    "authors": "Payman Kazemikhah, Xiangyu Luo, Byunghoon Kim, Yu-Peng Zhu, Ruolun Zhang, Md. Shafayat Hossain, M. Zahid Hasan",
+    "abstract": "The relative sign of the superconducting gap reveals the pairing mechanism and, in topological superconductors, can determine the topological invariant. However, conventional scanning tunneling microscopy, despite its atomic resolution, cannot directly resolve this sign. Here we establish a theoretical method to image the superconducting gap sign using spin-resolved tunneling around a single magnetic adatom. Reversing the tunneling bias and tip magnetization separates the measured spectra into four charge and spin channels with distinct energy symmetries. Superconducting coherence factors imprint opposite gap-sign contrasts on the charge and spin responses, allowing a double ratio of their Fourier-space intensities to eliminate unknown tip and impurity coupling strengths. Exact scattering calculations across random multiband structures recover the correct gap sign in 98-99\\% of cases with moderate scattering, demonstrating robustness beyond the weak-scattering approximation. We further extend this framework to relative superconducting phases, topological invariants, and chiral vortex states. These results establish spin-resolved tunneling as a route to phase-sensitive imaging of superconducting pairing and topology at the atomic scale.",
+    "source": "arXiv",
+    "category": "cond-mat.supr-con",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.09043v1",
+    "published": "2026-12-05",
+    "score": 6,
+    "matched": [
+     "topological superconduct",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": false
    }
   ],
   "Altermagnets and Novel Heterostructures": [
