@@ -1,0 +1,1190 @@
+{
+ "date": "2026-12-14",
+ "period": "2026-12-07 to 2026-12-14",
+ "total": 63,
+ "topic_order": [
+  "MBE Growth of Superconductors",
+  "Superconductor-Semiconductor Interfaces",
+  "Nanowire Selective Area and Template-Assisted Growth",
+  "Nanofabrication and Cleanroom Processes",
+  "Germanium and Sn-Ge Epitaxy",
+  "Planar Josephson Junctions",
+  "Single Junction and Sn-Based Devices",
+  "Josephson and Proximity Effects",
+  "Majorana and Topological Superconductivity",
+  "Altermagnets and Novel Heterostructures",
+  "Watched authors"
+ ],
+ "topics": {
+  "MBE Growth of Superconductors": [
+   {
+    "id": "doi:10.1088/1361-6668/aecbb2",
+    "title": "Identifying pair breaking and gap inhomogeneity in superconducting thin films from terahertz conductivity: limits set by correlated measurement errors",
+    "authors": "Shun Zhou, Fangwei Han, Qi Zhang",
+    "abstract": "Sub-gap states in disordered superconducting films set the dissipation and noise of nanowire single-photon detectors, kinetic-inductance detectors and microwave resonators. In terahertz conductivity spectra they appear as sub-gap absorption and a smeared absorption edge, which are attributed to Dynes pair breaking, Abrikosov\u2013Gor'kov pair breaking or a spatial distribution of the gap according to which model fits best. We determine when the data, rather than the analysis, fix this assignment. Using the Herman\u2013Hlubina theory with a finite pair-conserving scattering rate, we compute the expected \u03c7\u00b2 separation between each mechanism and its closest refitted competitor. The refitted mechanisms differ by only 1\u20132% in the inverse transmission, at frequencies between about 0.5 and 1.7 times twice the gap, which white noise of 0.4% resolves. Fits to open time-domain terahertz data of three NbN films, however, leave smooth residuals of 1.5\u20133.6%. If errors of this kind are present, the broadening fitted to these films cannot be assigned to a single mechanism: under a correlated error model the data disfavour the Dynes form for the thinnest film but do not separate Abrikosov\u2013Gor'kov pair breaking from a gap distribution, and with white-noise weighting the ranking changes between analyses. In synthetic spectra, a 1 \u00b5m uncertainty in the substrate\u2013reference thickness difference produces apparent broadening of the size reported for NbN, which fitting the corresponding phase removes. In a perpendicular field the spectra alone constrain the Dynes rate only weakly when the gap and the vortex fraction are free; its smooth field dependence comes mainly from the self-consistency relation imposed on the fit. For the cases studied, identifying the mechanism requires correlated errors below about 1%; a wider band or denser sampling helps much less than for white noise.",
+    "source": "Superconductor Science and Technology",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1088/1361-6668/aecbb2",
+    "published": "2026-12-08",
+    "score": 6,
+    "matched": [
+     "superconducting thin film",
+     "nanowire"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ],
+  "Superconductor-Semiconductor Interfaces": [
+   {
+    "id": "doi:10.1103/t91v-f54v",
+    "title": "Emergent spin quantum Hall edge states at the boundary of two-dimensional electron gas proximitized by an s -wave superconductor",
+    "authors": "M. V. Parfenov, V. S. Khrapai, I. S. Burmistrov",
+    "abstract": "",
+    "source": "Physical Review Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/t91v-f54v",
+    "published": "2026-12-09",
+    "score": 4,
+    "matched": [
+     "two-dimensional electron gas"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ],
+  "Nanowire Selective Area and Template-Assisted Growth": [
+   {
+    "id": "doi:10.1063/5.0362563",
+    "title": "Leveraging thermal stability of Ga2O3 on c -plane sapphire by selective area growth",
+    "authors": "Riena Jinno, Masami Kanzaki, Susumu Fukatsu",
+    "abstract": "The thermal stability of selective-area-growth (SAG)-grown \u03b1-Ga2O3 on c-plane sapphire substrates is investigated using Raman microscopy under an air atmosphere. The \u03b1-Ga2O3 film transforms into the thermodynamically stable \u03b2-phase at 650 \u00b0C, while a part of the SAG-grown \u03b1-Ga2O3 remains untransformed even after heating up to 1100 \u00b0C. The isolated geometry of the patches prevents lateral propagation of the\u03b2-Ga2O3 growth front in the SAG-grown \u03b1-Ga2O3. These results imply that structural relaxation is kinetically limited by the growth rate of \u03b2-Ga2O3 domains in the \u03b1-Ga2O3 film, as opposed to the SAG-grown \u03b1-Ga2O3, which is governed by the nucleation rate of \u03b2-Ga2O3 by design.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0362563",
+    "published": "2026-12-14",
+    "score": 11,
+    "matched": [
+     "selective area growth",
+     "selective-area"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "doi:10.1088/1361-6668/aecdb7",
+    "title": "Improved cryogenic photodiode optical biasing for low-noise and low-jitter superconducting nanowire single-photon detectors",
+    "authors": "jiahao hu, Weijun Zhang, Wenshuo Yu, Yuze Wang, Dongwei Chu, Yatao Peng, Huiqin Yu, Pusheng Yuan, Ling Wu, Lixing You",
+    "abstract": "We experimentally demonstrate an improved optical biasing scheme for superconducting nanowire single-photon detectors (SNSPDs), which employs a cryogenic InGaAs\u2013InP photodiode (PD) as a local bias source. It is found that, under illumination from a stable external light source, this PD generates a stable photocurrent in a cryogenic environment (~2.3 K), with fluctuations in the photocurrent potentially influenced -by fluctuations in the incident optical power and instability along the optical path. Furthermore, by screening and effectively blocking stray photons leaking from the PD, which give rise to background dark counts, we have achieved an SNSPD exhibiting an ultra-low dark count rate of 1 \u00d7 10\u207b\u2074 cps. Utilizing this improved optical biasing technique, our SNSPD achieved performance comparable to that obtained under conventional electrical biasing: a system detection efficiency of 80.7%, a background dark count rate of 32.6 cps, and a minimum timing jitter of 57.5 ps. These results indicate that cryogenic-PD-based optical biasing serves as a viable, low-noise, and low-jitter alternative to traditional electrical biasing. Moreover, this work offers useful design guidance for the future development of PD-based low-noise bias sources and for the construction of all-photonic SNSPD systems tailored for high-precision quantum photonics applications.",
+    "source": "Superconductor Science and Technology",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1088/1361-6668/aecdb7",
+    "published": "2026-12-11",
+    "score": 8,
+    "matched": [
+     "nanowire",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.13911",
+    "title": "Vapor Growth of Lead-Free Inorganic Perovskite Nanowires for near-infrared Optical Lasing",
+    "authors": "Luyao Shi, Hao Zhang, Xinting Shuai, Maryam Amiri, Dian Pan, Rohith Narra, Yijun Zhou, Xiang Zhang, Robert Vajtai, Claudine Katan, Jacky Even, Aditya Mohite, Pulickel M. Ajayan",
+    "abstract": "One-dimensional metal-halide perovskite nanowires (NW) are attractive for optoelectronic applications because their anisotropic low-dimensional geometry can provide optical confinement, waveguiding, and nanoscale cavity behavior. While lead-based perovskite NWs have been widely synthesized, tin-based perovskite NWs remain comparatively less studied. Here, we report a two-step chemical vapor deposition (CVD) method that enables the direct growth of CsSnI3-xBrx perovskite NWs on non-epitaxial substrates, including SiO2/Si and silver mirror coated SiO2. The NWs show room-temperature photoluminescence (PL) centered near 1.33eV, demonstrating near-infrared optical activity. Power-dependent PL measurements conducted under cryogenic conditions demonstrate hot-carrier emission at high excitation densities on SiO2/Si substrate and lasing near 1.31 eV with threshold as low as around 444 uJ/cm2 and highest Q factor being 408 on protected silver mirrors substrate, with polarization anisotropy tuned by the geometric optical cavity. These findings establish an effective vapor-phase method for growing all inorganic lead-free tin-based perovskite NWs for near-infrared optical applications.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.13911v1",
+    "published": "2026-12-08",
+    "score": 7,
+    "matched": [
+     "nanowire",
+     "tin-based"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.13110",
+    "title": "Direct Comparison of Cryogenic Split C-V and Hall Effect Mobilities in Si-based Quantum Computing Platforms",
+    "authors": "O. Daoudi, J. Pelloux-Prayer, A. Comiti, R. Lethiecq, E. Nowak, B. Cardoso Paz, G. A. Elbaz",
+    "abstract": "We present for the first time a direct comparison between the Hall Effect and Split C-V by performing Split C-V directly on Hall bars. Using a commercially available FD-SOI (Fully Depleted Silicon-On-Insulator) platform, we study a common, industrial, high-k/metal gate stack and confirm that the differences typically observed between the two techniques at room temperature are not related to device design but that wafer-level Split C-V performed on Hall bars reproduce the results of standard MOSFETs (Metal-Oxide-Semiconductor Field-Effect Transistors) co-integrated in-die on the same wafer. We further show that, contrary to room temperature, the two methods converge at cryogenic temperatures, even at low carrier densities (0.5 - 3 x 10^12 cm^-2), irrespective of the device type studied. Moreover, variable-temperature Split C-V on the die-level not only correctly reproduces information about the gate stack that is observable via the Hall Effect but can also be extended to provide a close estimation of cryogenic 300 mm wafer-level carrier mobility vs. inversion carrier density as a function of back-gate bias. Together, these results provide a path towards a viable process monitor for both Si-qubit and cryoelectronic gate-stack engineering, where improvements in current POR (Process Of Record) MOSFET material quality and interfaces will be crucial to reliable performance.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.13110v1",
+    "published": "2026-12-08",
+    "score": 6,
+    "matched": [
+     "silicon-on-insulator",
+     "soi",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.18761",
+    "title": "Insights into critical conditions for failure of neck-forming electromigrated nanowires",
+    "authors": "Mikhail Khenner",
+    "abstract": "Long, electromigration current-heated monocrystalline nanowires are morphologically unstable, and they ultimately break into small segments via a pinchoff at the thin necks. This paper develops a physico-mathematical model and a thermal/stress analysis of the electromigrated surface-deposited nanowire, where the axial diameter dependence of the thermal conductivity and the electric resistivity is accounted for. Using a geometric model of a single, thin, wire volume-conserving axisymmetric neck, we determine the critical applied voltage and the current density that are required to melt a neck of a given thickness, while the rest of the nanowire has a diameter implied by a volume conservation. These quantities, as well as the total stress (the sum of the electromigration and thermal stresses) are presented as functions of the experiment design parameters. Results show match to a third-party experiments.",
+    "source": "arXiv",
+    "category": "physics.app-ph",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.18761v1",
+    "published": "2026-12-11",
+    "score": 5,
+    "matched": [
+     "nanowire",
+     "resist"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1103/4bnr-yjgt",
+    "title": "Enhanced near-field thermal radiation driven by multiple corner and edge modes in subwavelength square nanowires",
+    "authors": "Jose Ordonez-Miranda, Minggang Luo, Michele Diego, Roman Anufriev, Victor Guillemot, Masahiro Nomura, Sebastian Volz",
+    "abstract": "",
+    "source": "Physical Review Applied",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/4bnr-yjgt",
+    "published": "2026-12-11",
+    "score": 4,
+    "matched": [
+     "nanowire"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ],
+  "Nanofabrication and Cleanroom Processes": [
+   {
+    "id": "doi:10.1063/5.0355993",
+    "title": "Dual-step oxygen source pulse sequence for defect modification in low-temperature ALD ZnO thin-film transistors",
+    "authors": "Seung-Hun Lee, Ahyun Park, Jihun Ha, Jae Woong Lee, Hae-In Hwang, Sungkyun Park, Chanyong Hwang, Jeong Hwan Kim",
+    "abstract": "Precise control of point defects and residual impurities in atomic layer deposition (ALD) grown oxide semiconductors is critical for optimizing the electrical characteristics of thin-film transistors (TFTs). However, conventional ALD processes using a single oxygen source suffer from an intrinsic trade-off between film growth and defect suppression under low-temperature conditions. Here, a dual-step oxygen source pulse sequence ALD strategy is introduced, in which water and ozone are sequentially pulsed within a single cycle to modulate the oxygen-related defect (OD) component and suppress carbon-related residuals in ZnO thin films grown at 120 \u00b0C. The water-based process affords a high growth rate but retains a relatively high OD contribution, whereas the ozone-based process suppresses OD formation while leaving carbon residues that degrade device performance. The dual-step sequence overcomes this trade-off by combining efficient surface reactions with enhanced removal of residual ligands and carbon byproducts. In particular, the water\u2013ozone (WO) sequence achieves the most favorable balance among growth, densification, and defect modification. Relative to the water single-step process, WO-ZnO TFTs exhibit an \u223c100% increase in saturation mobility (2.58\u20135.16 cm2/V s), with \u223c59% reductions in subthreshold swing (1.53\u20130.63 V/dec) and \u223c66% reductions in hysteresis window (2.70\u20130.93 V @1 nA). These findings establish that oxygen source pulse sequence, not oxygen source selection alone, governs defect chemistry in ALD oxide semiconductors, offering a new strategy for high-performance electronics.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0355993",
+    "published": "2026-12-07",
+    "score": 5,
+    "matched": [
+     "atomic layer deposition",
+     "ald"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ],
+  "Germanium and Sn-Ge Epitaxy": [
+   {
+    "id": "doi:10.1063/5.0351966",
+    "title": "Radio frequency readout and control of Ge/SiGe hole spin qubits with a global accumulation gate",
+    "authors": "Tien-Ho Chang, Chi-Wei Lee, Jian-Chang Zeng, Chia-Hao Wei, Ching-Hsiang Wang, Fu-Yuan Gu, Guan-Yu Yang, Ruei-Syuan Chiang, Ho-Chun Wu, Ming-Hao Lee, Ming-Wen Chu, Guang-Li Luo, Ta-Chun Cho, Shawn S. H. Hsu, Tzu-Kan Hsiao",
+    "abstract": "Hole spin qubits in undoped Ge/SiGe quantum well structures have advanced rapidly in performance and scalability. However, the stringent multilayer patterning and overlay requirements of conventional overlapping-gate devices create a bottleneck for academic proof-of-concept experiments involving few-qubit devices. Here, we present the fabrication and measurements of Ge/SiGe spin qubit devices with a global accumulation gate and single-layer depletion fine gates, which substantially reduce fabrication complexity. With careful design of the gate\u2013two-dimensional-hole-gas capacitance, we demonstrate radio frequency-based single-shot spin readout and coherent control of two single-spin qubits. We also characterize the spin coherence times and exchange tunability, which are similar to those reported in recent overlapping-gate Ge/SiGe spin qubit devices. By simplifying fabrication without sacrificing performance, our approach offers a more accessible device design for spin-based quantum technology research.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0351966",
+    "published": "2026-12-14",
+    "score": 24,
+    "matched": [
+     "sige",
+     "ge/sige",
+     "ge/si",
+     "hole spin qubit"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.16474",
+    "title": "Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor",
+    "authors": "Michael D. Randle, Omar Concepci\u00f3n, Patrick Zellekens, Marti Cabre Crawford, Prateek Kaul, Ambrishkumar J. Devaiya, Jonas Buchhorn, Koji Ishibashi, Thomas Sch\u00e4pers, Detlev Gr\u00fctzmacher, Norio Kumada, Dan Buca",
+    "abstract": "Integration of chiral transport phenomena into the CMOS platform underlying modern computation has the potential to transform information processing. However, transport signatures associated with the chiral-anomaly have remained confined largely to low-symmetry, difficult to process materials and have been essentially unexplored in conventional CMOS-compatible semiconductors. Here we show that dilute carbon alloying drives the group-IV semiconductor germanium-tin (GeSn) into a distinct magnetotransport regime. Carbon-alloyed GeSn (CGeSn) films exhibit pronounced negative longitudinal magnetoresistance together with a robust planar Hall effect. The magnetic field, angular, temperature, and composition dependence of these responses follow the transport phenomenology of the chiral-anomaly and closely mirror that reported for established topological materials. Remarkably, these signatures emerge in a material whose global topological electronic structure is as of yet unexplored, revealing an unexpected transport regime beyond current theoretical descriptions of GeSn based alloys. The systematic evolution of this behavior with carbon incorporation demonstrates that material design approaches focused on dilute alloy engineering provide a powerful route to realizing chiral-anomaly transport signatures in conventional semiconductors. These results establish CGeSn as a CMOS-compatible platform for exploring emergent chiral transport phenomena and motivate the development of a microscopic theory capable of explaining their origin.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.16474v1",
+    "published": "2026-12-10",
+    "score": 13,
+    "matched": [
+     "germanium",
+     "gesn"
+    ],
+    "watched": [
+     "Thomas Schapers"
+    ],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.18344",
+    "title": "Impact of gate stacks on 2D electron transport and electrostatic stability in Si/SiGe heterostructures",
+    "authors": "Alberto Mistroni, Yi-Xian Wu, Yuji Yamamoto, Henriette Tetzner, Oksana Fursenko, Costanza L. Manganelli, Marvin H. Zoellner, Giovanni Capellini, Michele Virgilio, Damiano Marian, Dominique Bougeard, Marco Lisker, Felix Reichmann",
+    "abstract": "The gate stack is a critical component of semiconductor quantum devices, as its materials and interface properties directly affect electrostatic control, charge noise, and device stability that can ultimately influence qubit performance. Here, we investigate through magnetotransport measurements the impact of gate dielectric material, deposition process and Si cap terminations on Si/SiGe heterostructures fabricated using approaches compatible with scalable, industrial processing of quantum devices. We first show that the oxide deposition technique affects the consumption of the crystalline Si cap: high-density plasma (HDP) deposition promotes more complete cap removal, whereas atomic layer deposition (ALD) provides improved thickness control for the thin oxide layers required in quantum devices but results in substantially less cap consumption. Although the presence of a residual crystalline Si cap (2-5 nm) has no measurable effect on the mobility or percolation density of the buried 2DEG at 1.5 K, it promotes surface-channel formation and introduces pronounced gate voltage hysteresis. In contrast, the device with fully consumed Si cap exhibits no detectable parallel surface conduction even at substantially higher gate voltages and significantly reduced hysteresis, potentially offering improved device stability during gate voltage excursions. We compare HDP SiO2, ALD SiO2, and ALD Al2O3 using low-temperature transport measurements. At both 1.5 K and 300 mK, ALD Al2O3 exhibits lower carrier mobility and a stronger remote Coulomb scattering contribution than ALD SiO2. The percolation density remains temperature independent for ALD SiO2, whereas it decreases markedly for ALD Al2O3, from a higher value at 1.5 K to one comparable to ALD SiO2 at 300 mK.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.18344v1",
+    "published": "2026-12-11",
+    "score": 12,
+    "matched": [
+     "heterostructure",
+     "atomic layer deposition",
+     "ald",
+     "sige"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.15143",
+    "title": "A Vertically Stacked Semiconductor Spin Qubit Array",
+    "authors": "Dario Denora, Pietro Borghi, Marion Bassi, Naoual El Yazidi, Mich\u00e8le Jakob, Lucas E. A. Stehouwer, Setareh Kazemzadeh, Giordano Scappucci, Stefano Bosco, Menno Veldhorst",
+    "abstract": "High qubit connectivity is essential for quantum computation, but semiconductor spin qubits have so far been limited to a single plane, which restricts their connectivity and routing paths. Here, we demonstrate that spin qubits can also be vertically integrated and routed between planes. To this end, we realize an addressable bilayer hole spin qubit array in a strained germanium double quantum well. Pauli spin blockade between vertically stacked dots provides vertical single-spin initialization and readout. We show coherent shuttling within and between layers and obtain single-qubit gate fidelities of 99% at every site. We measure and model the $g$-tensors and find that they depend on the layer and on the charge occupation, which we propose as knobs to locally engineer qubit properties. These results motivate three-dimensional spin qubit architectures for high-connectivity quantum circuits compatible with semiconductor manufacturing.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.15143v1",
+    "published": "2026-12-09",
+    "score": 9,
+    "matched": [
+     "germanium",
+     "strained germanium",
+     "hole spin qubit"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.14119",
+    "title": "Dipolar Ising coupling between electron and hole spin qubits in ambipolar SiMOS quantum dots",
+    "authors": "Declan Walden, Bohdan Khromets, Jonathan Baugh",
+    "abstract": "Electron and hole spin qubits offer complementary capabilities for silicon quantum processors, motivating architectures that combine electron-mediated quantum information transport with electrically controlled hole-spin processing. We propose a longitudinal electric dipole-dipole interaction between spatially separated electron and hole spin qubits in adjacent ambipolar SiMOS double quantum dots. A magnetic field gradient and site-dependent hole $g$-tensors generate spin-conditioned charge dipoles, producing a direct Ising coupling $f_{ZZ}$. For representative device parameters, we estimate a screened coupling of order 20 MHz and an entangling gate duration of tens of nanoseconds. At the symmetric bias point, the first-order detuning sensitivity of the interaction is strongly suppressed, while individual qubit frequencies remain charge sensitive. Simultaneous refocusing of both spins suppresses local dephasing while preserving the entangling interaction. Stronger tunnel coupling reduces leading-order tunnel-noise sensitivity but weakens the spin-conditioned dipoles and lengthens the gate, producing a tradeoff between gate speed and charge-noise-induced error. For the refocused gate, fidelity depends on the detuning-noise spectrum sampled by the control pulses. For the reference gate and the independent $1/f^\u03b1$ noise spectra considered, the predicted 99% fidelity threshold corresponds to a detuning-noise amplitude spectral density of approximately $20~\\mathrm{peV}/\\sqrt{\\mathrm{Hz}}$ at 30 MHz. Correlated electrical fluctuations can suppress gate errors through interaction-mediated detuning noise cancellation and potentially through opposite responses of electron and hole tunnel couplings to a common fluctuation. We propose state-dependent electric dipole spin resonance spectroscopy as an experimental test of the interaction.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.14119v1",
+    "published": "2026-12-09",
+    "score": 6,
+    "matched": [
+     "hole spin qubit",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ],
+  "Planar Josephson Junctions": [
+   {
+    "id": "doi:10.1063/5.0359098",
+    "title": "Programmable multistate dynamics and state convergence in a nanoscale skyrmion-defect system",
+    "authors": "Linjie Liu, Zhenxun Tang, Weijin Chen, Yue Zheng",
+    "abstract": "The demand for nanoscale devices with multiple stable states and programmable state transitions is driving the exploration of new physical platforms. Here, we demonstrate a magnetic skyrmion coupled to an annular defect as such a platform, where dynamic symmetry breaking by a biharmonic in-plane magnetic field enables precise control over multistate dynamics. Our work reveals several interrelated and previously unreported phenomena, including annular ratchet motion, self-trapping of skyrmions at distinct sites along the defect, phase-controlled multistability with sub-nanometer positioning, and state-convergence dynamics in which multiple initial states collapse into fewer final states under a fixed drive. The underlying mechanism is rooted in the deformation-mediated nonlinear response of the skyrmion, which bridges the temporal asymmetry of the drive and the spatial symmetry breaking of the steady state. These findings advance our current understanding of nonlinear skyrmion behavior and provides new opportunities for designing future skyrmionic devices.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0359098",
+    "published": "2026-12-07",
+    "score": 5,
+    "matched": [
+     "phase-controlled",
+     "in-plane magnetic field"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1103/xqt4-qpqn",
+    "title": "Upper critical in-plane magnetic field in quasi-two-dimensional layered superconductors",
+    "authors": "Huiyang Ma, Dmitry V. Chichinadze, Cyprian Lewandowski",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/xqt4-qpqn",
+    "published": "2026-12-09",
+    "score": 4,
+    "matched": [
+     "in-plane magnetic field"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ],
+  "Single Junction and Sn-Based Devices": [
+   {
+    "id": "doi:10.1103/rtml-y4z2",
+    "title": "Doping-controlled topological phase transition in superconducting Sn/Si(111)",
+    "authors": "Matthew Bunney, Lucca Marchetti, Domenico Di Sante, Carsten Honerkamp, Stephan Rachel",
+    "abstract": "",
+    "source": "Physical Review Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/rtml-y4z2",
+    "published": "2026-12-11",
+    "score": 6,
+    "matched": [
+     "sn/si"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ],
+  "Josephson and Proximity Effects": [
+   {
+    "id": "doi:10.1088/1361-6668/aecbb3",
+    "title": "Thickness window for proximity-induced superconductivity in top-contact MnBi2Te4/FeSe0.5Te0.5 van der Waals heterostructures",
+    "authors": "yan Zhu, Genhong Dai, Zeng Xiaotian, Yalin Zhang, Min Zhou, yunrui zyr, Zhongwen Xing",
+    "abstract": "The integration of a magnetic topological insulator with a superconductor provides a promising platform for realizing topological superconductivity and Majorana bound states. Here, we report a thickness-dependent proximity-induced superconducting response in a van der Waals heterostructure consisting of an intrinsic antiferromagnetic topological insulator MnBi2Te4 (MBT) grown on an iron-based superconductor FeSe0.5Te0.5 (FST) by pulsed laser deposition. By systematically varying the MBT thickness while keeping the FST thickness fixed, we identify an effective thickness window of 40\u201345 nm for the proximity-induced superconductivity in the present top-contact geometry. Transport measurements show that superconductivity persists up to 40 nm of MBT with a monotonically decreasing zero-resistance temperature T_{c}^{0}, but is quenched at 45 nm, where an insulating-like upturn emerges upon cooling, consistent with the intrinsic antiferromagnetic ordering of MBT. These findings establish an effective thickness window for designing MBT-based superconducting heterostructures and highlight the important role of magnetic ordering in governing the proximity effect in magnetic topological insulator systems.",
+    "source": "Superconductor Science and Technology",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1088/1361-6668/aecbb3",
+    "published": "2026-12-08",
+    "score": 21,
+    "matched": [
+     "heterostructure",
+     "resist",
+     "proximity effect",
+     "proximity-induced",
+     "majorana",
+     "topological superconduct",
+     "topological insulator"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.18622",
+    "title": "Quantum Fisher Information of Atomic Josephson Junctions from Microwave Admittance",
+    "authors": "Payman Kazemikhah, Byunghoon Kim, Ruolun Zhang, Xiangyu Luo, Yu-Peng Zhu, Md. Shafayat Hossain, M. Zahid Hasan",
+    "abstract": "Superconducting scanning-tunneling junctions bring phase-sensitive quantum measurements to the atomic scale, but how much information they contain about the superconducting phase, and how that information can be measured, remains unclear. Here we establish a theory of phase quantum Fisher information (QFI) for flux-biased superconducting junctions. We show that the physical phase variation acts through the tunneling coupling, whose derivative gives the Josephson current. Assigning the phase to the electrode pairing potentials instead introduces extensive charge fluctuations unrelated to the applied flux. With the correct phase description, QFI, inductive response, and zero-point current noise become successive frequency moments of the microwave absorption spectrum, providing rigorous bounds on phase sensitivity. Exact junction calculations reveal that conventional two-level Andreev models overestimate the bound-state contribution, while the quasiparticle continuum carries substantial additional information with a universal phase dependence in the wide-band limit. We further determine how temperature, fermion parity, and circuit fluctuations govern the information accessible to experiment. These results establish a quantitative connection between measurable electrical responses and the quantum geometry of atomic Josephson junctions, opening a route to phase-sensitive investigations of unconventional and topological superconductivity.",
+    "source": "arXiv",
+    "category": "cond-mat.supr-con",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.18622v1",
+    "published": "2026-12-11",
+    "score": 13,
+    "matched": [
+     "josephson junction",
+     "topological superconduct",
+     "parity",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.16620",
+    "title": "Andreev Spectroscopy via Higher Levels of a Superconducting Gatemon Qubit",
+    "authors": "David Feldstein-Bofill, Zhenhai Sun, Ksenia Shagalov, Shikhar Singh, Jacob Hastrup, Landry Bretheau, Valla Fatemi, Svend Kr\u00f8jer, Morten Kjaergaard",
+    "abstract": "The energy spectrum of a superconducting qubit carries information about the transmission channels of its Josephson junction. However, the lowest transitions provide limited information about the underlying channel distribution. Here, we use multilevel spectroscopy of a qubit with a gate-tunable semiconductor weak link to reconstruct individual channel transmissions. Transitions up to the fifth excited state reveal smoothly evolving channel trajectories and predominantly sequential channel opening under electrostatic gating. We further derive analytical relations between the qubit spectrum and the first three transmission power sums, allowing us to infer the microscopic channel structure without fitting individual transmissions. Finally, we include finite-length corrections, which do not change the qualitative channel evolution but modify the inferred transmission values.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.16620v1",
+    "published": "2026-12-10",
+    "score": 11,
+    "matched": [
+     "josephson junction",
+     "gatemon"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.15635",
+    "title": "Isospin-polarized Josephson junctions in bilayer graphene",
+    "authors": "Zihan Yan, Nicholas R. Poniatowski, Nadav Auerbach, Yiran Zhang, Kenji Watanabe, Takashi Taniguchi, Amir Yacoby",
+    "abstract": "Inducing superconductivity into symmetry-breaking phases of matter enables the generation of unconventional pairing correlations that are challenging to realize intrinsically. In this work, we introduce isospin-symmetry breaking phases in graphene as a versatile platform for Josephson devices realizing unconventional pairing in a ballistic and electrostatically tunable setting. Using Josephson interferometry to probe the induced superconducting state, we identify an interaction-driven $\u03c0$ junction phase where pairing is spatially modulated by isospin order in bilayer graphene. These interferometry results imply that the underlying symmetry-breaking phase spontaneously breaks time reversal symmetry while hosting states in both valleys, constraining the symmetry of the isospin order parameter. This graphene-based platform subsumes a variety of phenomena across superconductor-semiconductor and superconductor-ferromagnet hybrid devices, and provides a promising route to engineer topological Josephson junctions enabled by intrinsic time-reversal symmetry breaking in an inherently clean material system.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.15635v1",
+    "published": "2026-12-09",
+    "score": 10,
+    "matched": [
+     "superconductor-semiconductor",
+     "josephson junction"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.16345",
+    "title": "Statistical consistency of finite baths for equilibrium and real-time Josephson transport",
+    "authors": "Ruixin Zhou, Yiyan Wang, Bing Dong",
+    "abstract": "Time-dependent simulations of superconducting junctions need electrode models that retain sharp spectral features and occupation statistics during propagation. We construct a finite dissipative bath by jointly fitting spectral response (retarded hybridization) and occupation information (lesser hybridization), with a soft penalty on subgap deviations from the fluctuation--dissipation relation. Coupled modes and matrix-valued gain and loss are optimized together. For a quadratic junction Hamiltonian, the resulting covariance dynamics does not require a periodic drive. We benchmark the construction using equilibrium Josephson currents and constant-bias multiple Andreev reflection (MAR) in a noninteracting quantum-dot junction. A fitted bath with 16 modes per electrode gives relative $L_2$ curve errors below 2.5\\% for the equilibrium current--phase relation and below 2\\% for the period-averaged MAR current over $0.5\\leq eV/\u0394\\leq2$. It also resolves third-, fifth- and seventh-order MAR conductance peaks without bath-size or damping extrapolation. Sampled peak positions agree with a matched continuum Floquet reference within one local voltage-grid spacing, while peak-height suppression increases with order. Direct propagation resolves the periodic current, and the bath retains accurate current curves at four shifted dot levels without refitting.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.16345v1",
+    "published": "2026-12-10",
+    "score": 9,
+    "matched": [
+     "andreev reflection",
+     "multiple andreev reflection",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.13155",
+    "title": "Enhanced Josephson diode effect from spin-configuration selection mechanism",
+    "authors": "Chang Xu, Jiawei Yan",
+    "abstract": "We identify a spin-configuration selection mechanism that enhances the Josephson diode effect in an antiferromagnetically coupled double dot superconducting quantum interference device (SQUID). Using a deep-subgap effective Hamiltonian, we show that Rashba spin-orbital coupling can generate triplet crossed Andreev reflection, which suppresses the critical current in the deep-singlet regime and can overcome the exchange splitting to stabilize a triplet-dominated ground state. When SQUID-arm asymmetry and magnetic flux break inversion and time-reversal symmetries, the forward and reverse critical currents probe distinct singlet- and triplet-dominated spin configurations along a single gapped even-parity branch, with their triplet-weight contrast enhancing the diode efficiency. This fixed-parity, intrabranch mechanism complements parity-branch selection [\\href{https://arxiv.org/abs/2603.25558}{arXiv:2603.25558}], establishing many-body branch selection as a general route to Josephson diode enhancement.",
+    "source": "arXiv",
+    "category": "cond-mat.supr-con",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.13155v1",
+    "published": "2026-12-08",
+    "score": 9,
+    "matched": [
+     "andreev reflection",
+     "squid",
+     "rashba",
+     "critical current",
+     "parity"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.16445",
+    "title": "Giant Rashba-type spin splitting and high-mobility transport at the $\\text{SrTaO}_3/\\text{SrTiO}_3$ heterointerface",
+    "authors": "Yasar K. Arafath, Sarath Mohan, P. N. Santhosh, Prasanta Kumar Muduli",
+    "abstract": "Heterointerfaces of 5d transition metal oxides offer a highly promising platform for emergent quantum phenomena; however, achieving high carrier mobility simultaneously with giant spin-orbit coupling (SOC) remains a major experimental challenge. In this work, we report the observation of giant Rashba spin splitting and ultra-high carrier mobility in epitaxial SrTaO$_3$ (STA) thin films grown on SrTiO$_3$ (STO) substrate. We observe a giant positive magnetoresistance approaching 1200 % at 2 K (9 T) in the coherently strained films deposited under optimized oxygen-deficient conditions. Non-linear Hall effect measurements at low temperatures reveal multi-channel conduction, uncovering the presence of a high-mobility hole-like interfacial two-dimensional gas (2DEG) with an exceptionally high carrier mobility of $\\sim 3000\\text{ cm}^2\\text{V}^{-1}\\text{s}^{-1}$, conducting in parallel with the electron-like STA bulk and oxygen-deficient STO substrate. Furthermore, low-field magnetoresistance measurements exhibit a pronounced weak antilocalization (WAL) effect. Analysis of the WAL data using the Hikami-Larkin-Nagaoka model yields a giant interfacial Rashba spin-orbit coupling parameter of $\u03b1_R \\approx 1.2 \\times 10^{-12} \\text{ eV}\\cdot\\text{m}$, ranking among the highest reported for oxide heterointerfaces. These results establish STA/STO as a high-mobility platform with exceptionally strong spin-orbit coupling, offering new pathways for oxide-based spin-orbitronic devices.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.16445v1",
+    "published": "2026-12-10",
+    "score": 8,
+    "matched": [
+     "weak antilocalization",
+     "rashba",
+     "spin-orbit coupling"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.18925",
+    "title": "Gray Soliton Lattice Emerging from the Helical State of Rashba Superconductors",
+    "authors": "Kohei Mukasa, Yusuke Masaki",
+    "abstract": "Rashba superconductors under a magnetic field host finite-momentum superconductivity, which has attracted renewed attention as an intrinsic mechanism of the superconducting diode effect. Accordingly, finite-momentum pairing in these systems has been studied extensively, yet the fundamental properties of the amplitude-modulated stripe state, which competes with the phase-modulated helical state, remain unclear. Using fully self-consistent quasiclassical calculations, we determine the equilibrium finite-momentum states and their phase diagram. At low temperatures, the stripe state near its low-field boundary forms a lattice of gray solitons embedded in the helical state, and the transition at this boundary is driven first order by an attractive interaction between the solitons. We also show that Andreev bound states at the gray soliton cores provide a local spectroscopic signature of finite-momentum pairing, which is absent in the helical state with a uniform amplitude. Our findings reveal the key role of solitons in both the thermodynamics and excitation spectra of finite-momentum superconductivity in Rashba systems.",
+    "source": "arXiv",
+    "category": "cond-mat.supr-con",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.18925v1",
+    "published": "2026-12-11",
+    "score": 7,
+    "matched": [
+     "andreev bound state",
+     "rashba"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.17190",
+    "title": "Field-induced shift and broadening of the superconducting transition in strained epitaxial V/Pd bilayers",
+    "authors": "Sven Backlund, Daniel Primetzhofer, Gunnar K. P\u00e1lsson, Vassilios Kapaklis",
+    "abstract": "Vanadium films are candidates for superconducting electrodes in Josephson junctions, where any finite resistance of the electrodes causes dissipation. We measure the resistive transition of two Pd-capped epitaxial V films on MgO(001), 122 and 90 \u00c5 thick, in a perpendicular magnetic field. The two films have nearly the same extrapolated resistive upper critical field but exhibit a different response. In the thicker film, the field mainly shifts the transition to lower temperatures, and after correction for this shift the low-resistance parts of the curves approximately coincide. In the thinner film, the field also broadens the low-resistance tail, which is approximately Arrhenius, consistent with thermally activated vortex motion. This film has a higher sheet resistance and a lower transition temperature $T_c$, and hence a softer vortex lattice. If the uncapped V had the bulk $T_c$, the proximity effect of the Pd cap would account for the $T_c$ of the thicker film. The thinner film has an additional suppression of $T_c$, together with an out-of-plane expansion of its V lattice beyond the elastic prediction.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.17190v1",
+    "published": "2026-12-10",
+    "score": 7,
+    "matched": [
+     "resist",
+     "josephson junction",
+     "proximity effect"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.14513",
+    "title": "Tunable Band Gap and Spin Transport in Heterogeneous Armchair Nanotubes through Rashba Spin-Orbit Coupling",
+    "authors": "Hao-Ru Wu, Hong-Yi Chen, Jhih-Shih You, Yiing-Rei Chen",
+    "abstract": "In this article, we investigate the interplay between the interface geometry and the spin transport in our heterogeneous carbon nanotube (CNT) system, where the tubes are composed of two panels, one with and one without the interaction of Rashba spin-orbit coupling (RSOC), jointed by lengthwise boundaries along the axis. We find that the geometry of the pristine-RSOC interfaces strongly modifies the low-energy band structure, leading to a geometry-driven transition between metallic and semiconducting behavior and, consequently, pronounced changes in the spin-polarized transport properties. Our result provides interesting insights into the general principles of low-energy band engineering and possible route on designing tunable spintronic devices in graphene-based systems.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.14513v1",
+    "published": "2026-12-09",
+    "score": 6,
+    "matched": [
+     "rashba",
+     "spin-orbit coupling"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1103/8rtf-lq4v",
+    "title": "Hydrogen-contamination-induced device variability in Al/AlO x /Al Josephson junctions",
+    "authors": "Yu Zhu, Aldilene Saraiva-Souza, F\u00e9lix Beaudoin, Hong Guo",
+    "abstract": "",
+    "source": "Physical Review Applied",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/8rtf-lq4v",
+    "published": "2026-12-09",
+    "score": 6,
+    "matched": [
+     "josephson junction"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1103/d5mf-7h1x",
+    "title": "Effects of Weyl nodes orientation on Andreev reflection in Weyl semimetal-superconductor junctions",
+    "authors": "Brian Moglia, Francesco Buccheri",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/d5mf-7h1x",
+    "published": "2026-12-09",
+    "score": 6,
+    "matched": [
+     "andreev reflection"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.12788",
+    "title": "High-Field Odd-Parity Superconductivity in the Locally Noncentrosymmetric Superconductor CeRh$_2$As$_2$",
+    "authors": "Shiki Ogata, Takuto Yamada, Shunsaku Kitagawa, Kenji Ishida, Manuel Brando, Elena Hassinger, Christoph Geibel, Seunghyun Khim",
+    "abstract": "In superconductors lacking local inversion symmetry, magnetic fields can drive a transition from even- to odd-parity superconducting states, enabled by staggered Rashba spin-orbit coupling. Despite their conceptual importance, experimental identification of such parity transitions has remained elusive. We determine the spin states across the field-induced phases of CeRh$_2$As$_2$, a model platform for locally noncentrosymmetric superconductivity. By extending the measurements to higher magnetic fields than in our previous studies, we access the full high-field superconducting regime and uncover features that were previously inaccessible. We identify a qualitative change in the spin susceptibility that distinguishes the low-field and high-field superconducting states, establishing their even- and odd-parity characters, respectively. The field-evolution of the spin susceptibility further reveals a region in which even- and odd-parity components coexist, likely associated with antiferromagnetic order that breaks inversion symmetry. These results provide definitive experimental evidence for a magnetic-field-driven superconducting parity transition in a locally noncentrosymmetric superconductor.",
+    "source": "arXiv",
+    "category": "cond-mat.supr-con",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.12788v1",
+    "published": "2026-12-08",
+    "score": 5,
+    "matched": [
+     "rashba",
+     "spin-orbit coupling",
+     "parity"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1088/1361-6668/aecbb5",
+    "title": "Design and experimental demonstration of a 44 GHz superconducting bit-stream dynamic recirculating memory",
+    "authors": "Lijuan Li, Bicong Weng, Mingfan Chen, Shucheng Yang, Xue Zhang, Xiaoping Gao, Huanli Liu, Minghui Niu, Jie Ren",
+    "abstract": "High-speed, scalable superconducting memory is needed for cryogenic computing to buffer and deliver data at rates comparable to single-flux-quantum (SFQ) logic under stringent 4 K power and integration constraints. Existing approaches offer advantages in speed, density or capacity, but combining tens-of-gigahertz operation, compact implementation, same-stage superconducting integration and local buffering for near-memory computing remains challenging. Here we report a superconducting bit-stream dynamic recirculating memory (BS-DRM) architecture that stores data in the time domain rather than a spatial array. Multi-bit data circulate as an SFQ pulse train in a regenerative loop formed mainly by Josephson transmission lines (JTLs), enabling compact dynamic storage with continuous pulse refreshing. A one-dimensional temporal-addressing scheme uses a counter-based readout control module to track the recirculation phase and open the readout window only when the word head reaches the output. This avoids cyclic-shift ambiguity while reducing the need for multi-line address decoding and long routing paths. A 16-bit prototype fabricated in a niobium SFQ process contains 320 Josephson junctions, occupies 0.38 mm\u00b2, and experimentally demonstrates write, hold, read, erase and rewrite at the principal 44 GHz clock condition. On-chip clock generation and shift-register buffering enable high-frequency testing through low-frequency external interfaces. The measured memory-core bias power is 0.113 mW, corresponding to an energy per bit of 2.51 fJ at a measured loop bit rate of 45.0 Gb s\u207b\u00b9. Circuit-level scaling analysis indicates that larger loops improve functional density by amortizing fixed control overhead. These results demonstrate a practical route towards compact, high-speed, low-energy and scalable superconducting memory for cryogenic local data buffering and near-memory computing.",
+    "source": "Superconductor Science and Technology",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1088/1361-6668/aecbb5",
+    "published": "2026-12-08",
+    "score": 5,
+    "matched": [
+     "josephson junction",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1088/1361-6668/aecbba",
+    "title": "Field-free superconducting diode and tunable vortex dynamics in NbN/FePt stripe-domain heterostructures",
+    "authors": "J C Zapata, E De Biasi, Martin Sirena, Jeehoon Kim, Nestor Haberkorn",
+    "abstract": "We demonstrate reconfigurable, field-free superconducting diode behavior in NbN/FePt and NbN/AlN/FePt heterostructures with remanent stripe domains in the FePt layer. NbN films 10 nm thick are capped either directly with FePt or through a thin AlN spacer, which reduces electronic proximity effects while preserving magnetic coupling through stray fields. At zero applied magnetic field, the superconducting diode efficiency reaches approximately 50-60% in NbN/FePt when the stripes are perpendicular to the current and is strongly reduced when they are parallel. The diode effect persists in NbN/AlN/FePt with efficiencies reaching approximately 35-40%, supporting a magnetic origin of the nonreciprocity. We interpret the response as asymmetric vortex transport in the remanent magnetic landscape, with preferential edge vorticity and a Lorentz force that favors inward flux injection or outward motion depending on current polarity. Under applied perpendicular magnetic fields, the interplay between the external field and the magnetic stray fields modifies the flux-flow instability and the apparent instability velocity inferred from transport, with values below those reported for bare NbN films. These results show that stripe-domain ferromagnetic overlayers provide a reconfigurable route to control superconducting nonreciprocity and flux-flow stability in NbNbased heterostructures.1.",
+    "source": "Superconductor Science and Technology",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1088/1361-6668/aecbba",
+    "published": "2026-12-08",
+    "score": 5,
+    "matched": [
+     "heterostructure",
+     "proximity effect"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.11954",
+    "title": "Theory of the Electronic Structure of Proximitized Bilayer Graphene Quantum Dots: Continuum and Atomistic Approaches",
+    "authors": "David T. S. Perkins, Ivan Verstraeten, Bert Jorissen, Lucian Covaci, Aires Ferreira",
+    "abstract": "Gate-defined bilayer graphene quantum dots (BLG QDs) have emerged as a promising platform for condensed matter and quantum science research, yet a quantitative theoretical agreement between continuum and atomistic descriptions of their single-particle electronic-level structure has remained elusive. Here, we demonstrate excellent agreement between the predictions of minimum continuum and tight-binding models of gate-defined BLG QDs proximitized by an atomically thin semiconductor. The bound states are found analytically using an infinite mass boundary condition, while lattice-based simulations give us access to the fine details of level spectra of BLG QD models with realistic confinement potentials. These approaches are found to agree well across a wide range of QD sizes, external electromagnetic fields and proximity-induced spin-orbit couplings. As an application, we compute valley g-factors and demonstrate that the interplay between spin-orbit coupling, interlayer potential and magnetic field enables the precise engineering of level crossings, degeneracies and ground state quantum numbers. Our results complement previous theoretical studies and highlight the potential of QDs formed in BLG-based van der Waals heterostructures for quantum science applications. The atomistic tight-binding framework developed here is of utility for realistic studies of BLG-based QDs and, thus, may be useful for guiding future developments in the field.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.11954v1",
+    "published": "2026-12-07",
+    "score": 5,
+    "matched": [
+     "heterostructure",
+     "proximity-induced",
+     "spin-orbit coupling"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.16270",
+    "title": "Parity mixing and enhancement of superconductivity by magnetic monopole order",
+    "authors": "Ryuji Hakuno, Youichi Yanase",
+    "abstract": "We investigate how odd-parity magnetic monopole order affects fluctuation-mediated superconductivity in a bilayer Rashba--Hubbard model. The model describes correlated Dirac electrons in nonsymmorphic crystalline systems. We calculate multipole susceptibilities within the random phase approximation and determine superconducting instabilities using the linearized Eliashberg equation. The magnetic monopole order breaks inversion and time-reversal symmetries while preserving their product, allowing even- and odd-parity pairing components to mix in a time-reversal-symmetry-breaking manner. The molecular field of magnetic monopole order suppresses uniform magnetic monopole fluctuations, but it has a nontrivial effect on superconductivity depending on the dominant pairing symmetry. The superconducting instability is suppressed in the odd-parity-dominant pairing state, whereas it is enhanced over a finite range of the molecular field in the even-parity-dominant pairing state. Our analysis suggests that the latter unusual behavior originates from the reconstruction of Bloch wave functions, which favors intraband pairing and compensates for the suppression of the effective pairing interaction. We also calculate the superconducting spin susceptibility assuming a phenomenological mixed-parity gap function, motivated by recent experiments on CeRh$_{2}$As$_{2}$. The results are qualitatively consistent with the nuclear magnetic resonance experiments.",
+    "source": "arXiv",
+    "category": "cond-mat.supr-con",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.16270v1",
+    "published": "2026-12-10",
+    "score": 4,
+    "matched": [
+     "rashba",
+     "parity"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ],
+  "Majorana and Topological Superconductivity": [
+   {
+    "id": "arxiv:2612.17259",
+    "title": "Antiphase symmetry and information limits of Floquet Majorana conductance sums in quantum-dot chains",
+    "authors": "Ruixin Zhou, Yiyan Wang, Boliang Yu",
+    "abstract": "We identify a time-glide constraint on the Floquet \\(\u03c0\\) gap and two limits on what a scalar conductance sum can determine in an antiphase-driven proximitised quantum-dot Kitaev chain. For a two-site periodic extension, the Bloch Hamiltonian is covariant under sublattice exchange combined with a half-period time translation. On the equal-amplitude line this covariance becomes a time-glide symmetry. Together with particle--hole symmetry, it makes the relevant half-period block determinant real and momentum-even. Zeros of this determinant close the \\(\u03c0\\) gap, so the closing condition is codimension one in \\((A,k)\\), and every \\(\u03c0\\)-gapped point on this line has \\(\u03bd_\u03c0=0\\). For the equal-bond \\(r=1\\) extension, the nodal curve spans a finite amplitude interval and terminates at a nondegenerate fold; phase detuning generically leaves isolated class-D closings. In the weak-contact, zero-temperature isolated-resonance limit, particle--hole symmetry pins the single-terminal Floquet-Majorana sum across an amplitude interval supporting an isolated endpoint mode, so one scalar value does not determine the drive amplitude. Finite length, contact linewidth, and temperature round this plateau and can produce isolated, protocol-dependent crossings. Under symmetric bias, the same zero-quasienergy conductance-sum level occurs at two amplitudes on opposite sides of the \\(\u03c0\\)-gap opening of the \\(r=1\\) extension. The lower point is \\(\u03c0\\)-gapless; the upper point is fully gapped with \\((\u03bd_0,\u03bd_\u03c0)=(-1,0)\\), although finite chains with the same local parameters host zero-quasienergy edge modes at both. Thus one scalar conductance sum need not determine either the drive amplitude or the \\(\u03c0\\)-gap status of the specified extension.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.17259v1",
+    "published": "2026-12-10",
+    "score": 10,
+    "matched": [
+     "majorana",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "doi:10.1103/j1qm-zs27",
+    "title": "Erratum: Majorana zero modes in a two-dimensional p -wave superconductor [Phys. Rev. B 96, 060505(R) (2017)]",
+    "authors": "V\u00f5 Ti\u00ea\u0301n Phong, Niels Walet, Francisco Guinea",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/j1qm-zs27",
+    "published": "2026-12-10",
+    "score": 8,
+    "matched": [
+     "majorana"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "doi:10.1103/1vnf-h3nw",
+    "title": "Proximate quantum spin liquids and Majorana continua in magnetically ordered Kitaev magnets",
+    "authors": "Peng Rao, Roderich Moessner, Johannes Knolle",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/1vnf-h3nw",
+    "published": "2026-12-08",
+    "score": 8,
+    "matched": [
+     "majorana"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "doi:10.1038/s41467-026-80842-9",
+    "title": "Wafer-scale complementary integrated LiNbO3/Bi2Se3 heterostructures for intelligent optoelectronics",
+    "authors": "Tiefeng Yang, Manyan Xie, Heyuan Guan, Ziliang Fang, Fang Zhong, Hanrong Xie, Rui Rong, Ziyi Huang, Haoran Guo, Chui Pian, Zhenyang Luo, Tiange Zhao, Shikun Duan, Xu Ouyang, Yuming Wei, Zhen Wang, Weida Hu, Huihui Lu",
+    "abstract": "",
+    "source": "Nature Communications",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1038/s41467-026-80842-9",
+    "published": "2026-12-14",
+    "score": 6,
+    "matched": [
+     "heterostructure",
+     "bi2se3"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1063/5.0355706",
+    "title": "Gate adjustable MoTe2/Bi2Te3 heterojunction photodetectors",
+    "authors": "Wenyu Lei, Baolin Zhao, Jin Xie, Jie Yang, Minyan Liu, Xiaokun Wen, Wenfeng Zhang",
+    "abstract": "van der Waals heterojunctions based on two-dimensional (2D) materials have attracted tremendous attention for their potential applications in optoelectronic devices. Herein, we demonstrated a self-driven photodetector device based on MoTe2/Bi2Te3 van der Waals heterojunction. Through electrostatic gating, the MoTe2/Bi2Te3 heterojunction can be dynamically tuned from a P\u2013n to N\u2013n junction, and under zero bias with 900 nm light illumination, the photocurrent transition changes from negative to positive with the corresponding responsivity (R) and specific detectivity (D*) varying from 0.018 to 0.41 A W\u22121 and from 2.24 \u00d7 1011 to 1.08 \u00d7 1012 Jones, respectively. Furthermore, the MoTe2/Bi2Te3 heterojunction photodetector exhibits an ultrafast response speed of 24 ns and a high dynamic response bandwidth over 2 MHz. Our investigation enhances the understanding of 2D heterojunctions for designing gate-tunable devices and reveals promising potentials of MoTe2/Bi2Te3 heterojunction in future optoelectronic applications.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0355706",
+    "published": "2026-12-07",
+    "score": 6,
+    "matched": [
+     "bi2te3",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.16299",
+    "title": "Proposal of a Topological Space-Time Crystal in the Honeycomb Lattice Fermion System Driven by Surface Acoustic Waves",
+    "authors": "Naoki Itsui, Masafumi Udagawa, Takashi Oka",
+    "abstract": "Periodic driving is a powerful tool for controlling quantum matter and realizing phases without equilibrium counterparts. Most studies consider spatially uniform drives; a propagating wave instead breaks spatial and temporal translations separately while preserving a combined space-time translation, thereby realizing a space-time crystal. Here we study noninteracting fermions on the honeycomb lattice whose nearest-neighbor hoppings are modulated by the strain field of a surface acoustic wave (SAW), a setting motivated by graphene and Kitaev quantum spin liquids. Using the generalized Floquet--Bloch theory of space-time crystals, we compute the bulk and edge quasienergy spectra as functions of the SAW polarization, wave vector, amplitude, and frequency. Circularly polarized SAWs gap out the Dirac points, whereas linearly polarized SAWs leave them gapless. When the SAW frequency is comparable to the bandwidth, the system enters an anomalous Floquet phase, in which chiral edge modes traverse both the zero- and $\u03c0$-quasienergy gaps while all bulk Floquet bands have zero Chern number. A van Vleck expansion traces the gap to an effective Haldane-type next-nearest-neighbor hopping and relates its magnitude to the strain amplitude, wave vector, and frequency. Finally, we discuss applications to graphene and Kitaev quantum spin liquids and show that a SAW-induced Majorana gap in $\u03b1$-RuCl$_3$ can be opened.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.16299v1",
+    "published": "2026-12-10",
+    "score": 4,
+    "matched": [
+     "majorana"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1103/fyv5-zmx4",
+    "title": "Lepton Double Charge Exchange Reactions as Probes for Lepton Number Violation",
+    "authors": "H. Lenske, F. Cappuzzello, A. Spatafora, ",
+    "abstract": "Lepton number violating (LNV) A ( e \u2212 , e + ) X double charge exchange (LDCE) reactions on nuclei at accelerator facilities with multi-GeV beams are proposed as a probe for physics beyond the standard model (BSM). A second order formalism is presented including LNV dynamics by the left-right symmetric model (LRSM). For practical studies a phenomenological model is used to estimate LDCE cross sections numerically. Sizable cross sections are predicted for multi-GeV beam energies. LDCE reactions proceed preferentially by the energy-momentum dependent left-right mixing terms. While Majorana mass terms are negligible for light neutrinos, they may become sizable for heavy neutral leptons at higher beam energies. In the 10 GeV region inclusive total LDCE cross sections of about 100 \u00d7 | \u0393 BSM | 2 fb in units of the BSM vertices are predicted, increasing strongly with energy and target mass. LDCE experiments seem to be feasible with existing equipment under full laboratory control and free of the constraints imposed on decay or capture experiments of nuclear and hadronic systems.",
+    "source": "Physical Review Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/fyv5-zmx4",
+    "published": "2026-12-10",
+    "score": 4,
+    "matched": [
+     "majorana"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.15889",
+    "title": "Quantum simulation of the $\\mathbb{Z}_3$ chiral clock model with globally driven Rydberg atom arrays",
+    "authors": "Denis V. Kurlov, Anatoliy I. Lotkov, Valerii K. Kozin, Chayma Bouazza, Jelena Klinovaja, Daniel Loss",
+    "abstract": "The $\\mathbb{Z}_3$ chiral clock model is the minimal lattice model that hosts parafermion edge modes, the interacting $\\mathbb{Z}_n$ generalization of Majorana modes. We show how a globally driven Rydberg atom array realizes this model in its low-energy sector. A logical qutrit is encoded in the single-excitation manifold of a triangular three-atom cell. The global Rabi drive generates the transverse field and a common rotation of the unit cells makes the effective qutrit-qutrit interaction chiral. The $\\mathbb{Z}_3$ symmetry broken by the bond geometry is restored by two Rabi-dressed ancilla atoms per bond, whose adiabatic response cancels the two-body $\\mathbb{Z}_3$-breaking terms, and by per-vertex detuning offsets that absorb the one-body $\\mathbb{Z}_3$-breaking remainder. We use a realistic parameter regime achievable in present-day experiments. The exact diagonalization of the full microscopic Rydberg Hamiltonian demonstrates excellent agreement between its low-energy spectrum and the full spectrum of the chiral clock model. In noiseless simulations, a global anneal prepares the low-energy ordered manifold. Time-programmable per-atom detunings prepare clock configurations whose subsequent quench dynamics closely follow the target model. Both demonstrated preparation protocols exceed the platform's quoted total programmed-duration limit.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.15889v1",
+    "published": "2026-12-09",
+    "score": 4,
+    "matched": [
+     "majorana"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.13881",
+    "title": "Exchange dictates the phase diagram of twisted bilayer MoTe2",
+    "authors": "Lennart Klebl, Salahudin V. Smailagi\u0107, Ammon Fischer, Julian May-Mann, Andrew J. Millis, Ronny Thomale, Tobias Helbig",
+    "abstract": "Transport experiments on twisted bilayer MoTe2 reveal superconductivity near fractional and reentrant integer quantum anomalous Hall states within the first moir\u00e9 Chern band. Starting from a spin-valley-polarized normal state, we perform functional renormalization group calculations to show that the superconducting and density-wave instabilities in neighboring regions of our phase diagram share a common microscopic origin. The exchange component of the dual-gated Coulomb repulsion enhances particle-hole bond fluctuations that drive a bond order with moir\u00e9 Kekul\u00e9 character. Across a range of momentum transfers, these fluctuations also supply the dominant Cooper-channel attraction for topological superconductivity with competing chiral $p$- and $f$-wave pairing. The conventional direct-channel random phase approximation misses the bond fluctuations central to this mechanism. At the representative hole filling $2/3$, self-consistent Hartree-Fock calculations yield a commensurate Kekul\u00e9-Y anomalous Hall crystal, providing a candidate explanation for the nearby reentrant Hall response.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.13881v1",
+    "published": "2026-12-08",
+    "score": 4,
+    "matched": [
+     "topological superconduct"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ],
+  "Altermagnets and Novel Heterostructures": [
+   {
+    "id": "doi:10.1103/31c3-873d",
+    "title": "Growth of altermagnetic \u03b1 \u2212 MnTe films: Substrate variation and surface modification",
+    "authors": "M. Dittmar, L. Hirnet, H. Haberkamm, F. Beisler, C.-W. Chuang, R. Ganser, P. Kagerer, M.-J. Huang, J. Buck, M. Hoesch, K. Rossnagel, M. \u00dcnzelmann, F. Reinert",
+    "abstract": "",
+    "source": "Physical Review Materials",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/31c3-873d",
+    "published": "2026-12-10",
+    "score": 24,
+    "matched": [
+     "altermagnet",
+     "mnte",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.15045",
+    "title": "Magnetocrystalline anisotropy and N\u00e9el vector reorientation driven by first-order spin-orbit splitting in p-type altermagnetic $\u03b1$-MnTe",
+    "authors": "Oleg Rubel, Marine Balanant, Xavier Rocquefelte",
+    "abstract": "$\u03b1$-MnTe is an altermagnet with a small spontaneous anomalous Hall conductivity, and hole doping has been proposed as a way to enhance it. Li doping, however, turns the N\u00e9el vector from the basal plane to the $c$ axis, where symmetry forbids the anomalous Hall effect. We show that this reorientation comes from the first-order spin-orbit splitting of the degenerate top of the valence band at the $A$ point. When the N\u00e9el vector turns to the $c$ axis, the valence band edge rises by 0.25 eV. Li on Mn sites acts as an acceptor that shifts the Fermi energy rigidly into the valence band, and each hole lowers the energy of this orientation by up to the same amount, enough to turn the N\u00e9el vector already at a few $10^{19}$ cm$^{-3}$. Symmetry arguments show that, by the same mechanism, doping an insulating compensated collinear magnet whose band edge is an orbital doublet protected by a rotation axis of order three or higher favours a N\u00e9el vector along this axis, where the anomalous Hall effect is forbidden.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.15045v1",
+    "published": "2026-12-09",
+    "score": 24,
+    "matched": [
+     "altermagnet",
+     "mnte",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.12936",
+    "title": "Altermagnetic Spin Splitting and Anomalous Hall Responses in Rare-Earth hexagonal antimonides",
+    "authors": "Chanchal K. Barman, Alessio Filippetti, Fabio Bernardini",
+    "abstract": "We propose the little explored class of hexagonal rare-earth antimonides as potentially viable materials for efficient spintronic and spin-orbitronic implementations. Taking antiferromagnetic GdPdSb as a reference, we show by ab-initio calculations and symmetry analysis that the peculiar structural and magnetic properties of these systems are directly reflected into altermagnetic electronic structure and intrinsic Hall responses. Specifically, the nonrelativistic magnetic structure displays a robust altermagnetic spin splitting which firmly persists even in the presence of spin-orbit coupling. Furthermore, relativistic magnetic symmetry allows finite anomalous Hall and spin anomalous Hall conductivities generated by uncompensated Berry and spin-Berry curvatures, respectively. These results establish GdPdSb as a promising material prototype where robust altermagnetism and intrinsic spin-current conversion mechanisms can be actually achieved and exploited in devices.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.12936v1",
+    "published": "2026-12-08",
+    "score": 17,
+    "matched": [
+     "spin-orbit coupling",
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.11984",
+    "title": "Unified spin-fermion description of spiral magnetic order and altermagnetic splitting in the EuTX materials family",
+    "authors": "Rishi Rao, Niraj Aryal",
+    "abstract": "The rich magnetic phase diagram and topological transport properties of the Eu$TX$ materials family provide a promising avenue to study the interplay of electronic structure, topology and magnetism. Materials such as EuAuSb, EuCuAs and EuCuSb were found to have non-collinear helical magnetic ordering and Dirac-like states, with EuAuSb in particular predicted to host interaction-induced reconstruction of the Fermi surface reminiscent of $p$-wave altermagnetism. Here we investigate the complex interplay of electronic structure and magnetism within this materials family by constructing a minimal, symmetry-enforced, spin-fermion model starting from first-principles density functional theory calculations. The coupling between conduction $TX$ electrons and magnetic Eu moments is represented by a tensor-valued non-local Kondo exchange within a single-$Q$ spiral ansatz. We find that by including symmetry-allowed antisymmetric terms in the exchange tensor, we recover a rich magnetic phase diagram containing experimentally observed in-plane and out-of-plane spiral orderings with tunability as a function of antisymmetric exchange and chemical potential. We observe a correlation between effective antisymmetric exchange and $X$-atom spin-orbit coupling strength. Our results further indicate altermagnetic spin-splitting within this materials family, with tunability via chemical substitution of the $X$ atom. We predict that each of the spiral magnetic states within this materials family displays large momentum-dependent spin-splitting when moving away from the $k_x$-$k_y$ plane, with the largest splitting displayed by the 90$^\\circ$ helical state of EuCuAs. Our work provides a new avenue for understanding the interplay between magnetic ordering, topological bands, and altermagnetism in this family of magnetic Dirac materials.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.11984v1",
+    "published": "2026-12-07",
+    "score": 17,
+    "matched": [
+     "spin-orbit coupling",
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.16822",
+    "title": "Altermagnetic Superlattice: Imaging Real-Space Spin Signatures",
+    "authors": "Xing-Yao Guo, Xizhi Fu, Jin-Xin Hu",
+    "abstract": "Altermagnetism is characterized by distinctive momentum-dependent spin splitting, yet identifying its real-space signatures in two-dimensional materials remains challenging. In this Letter, we show that the momentum-dependent spin splitting can be converted into a mesoscopic real-space fingerprint by subjecting the altermagnet to an electrostatic superlattice potential. For a $d$-wave altermagnet, the spin-polarized local density of states exhibits a characteristic $d$-wave spatial pattern within each supercell. This mesoscopic pattern offers a new route to identifying altermagnetic order by spin-polarized scanning tunneling microscopy without resolving the atomic-scale magnetic sublattices. Beyond this equilibrium spin signature, local spin photocurrents can be induced in the altermagnetic superlattice by spatially uniform illumination. Depending on the light polarization, these spin photocurrents form distinct spatial textures, including novel nanoscale vortices. Our results therefore establish artificial superlattices as a platform for real-space identification of altermagnetic order and optical control of spin-current textures.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.16822v1",
+    "published": "2026-12-10",
+    "score": 16,
+    "matched": [
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.14704",
+    "title": "Altermagnetic Fermi superfluids at the BEC-BCS crossover",
+    "authors": "Xia-Ji Liu, Hui Hu",
+    "abstract": "We investigate the zero-temperature phase diagram of a two-dimensional $s$-wave Fermi superfluid with $d$-wave altermagnetic spin splitting across the BEC-BCS crossover, using Gaussian pair-fluctuation theory beyond mean-field. We predict a remarkably broad stability window for the inhomogeneous Fulde-Ferrell-Larkin-Ovchinnikov (FFLO) superfluid, which emerges beyond a critical altermagnetic coupling $\u03bb_{c}$ and extends from the BCS regime into the crossover region. The instability of the uniform superfluid is driven by two distinct mechanisms: quasiparticle gap closing on the BCS side and softening of a finite-momentum roton minimum in the Goldstone-mode dispersion near the crossover. Both are unified by the Landau criterion, according to which the critical superfluid velocity vanishes at $\u03bb_{c}$ through either fermionic or collective excitations. At weak attraction, the FFLO phase terminates at a second critical coupling $\u03bb_{\\mathrm{FFLO}}$, beyond which the system becomes normal. Remarkably, for sufficiently strong altermagnetic coupling, a re-entrant FFLO phase emerges, enclosing a pocket of normal state on the BCS side. We further show that altermagnetism substantially reshapes the equation of state, with modest effects in the BCS regime but pronounced changes near unitarity and on the BEC side, where the effective mass of composite bosons is enhanced.",
+    "source": "arXiv",
+    "category": "cond-mat.supr-con",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.14704v1",
+    "published": "2026-12-09",
+    "score": 16,
+    "matched": [
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.14288",
+    "title": "Triplet Pairing in an Altermagnetic Hubbard Model for Ultracold Atoms",
+    "authors": "Tao Cheng, Wei-Jian Liang, Jian-Jian Miao, Wei-Qiang Chen",
+    "abstract": "We study pairing in an altermagnetic Hubbard model proposed for ultracold atoms within the random-phase approximation. We find that diagonal-bond spin-triplet p-wave pairing dominates over singlet pairing in a finite parameter regime. This competition is governed by Fermi-surface evolution: as the \u03b1 pockets shrink toward the Lifshitz transition, the dominant wave vector of the magnetic response shifts toward \u0393 in the folded Brillouin zone, increasing the relative importance of small-momentum altermagnetic fluctuations. Near the magnetic instability, these fluctuations favor triplet pairing. The leading triplet channel belongs to the two-dimensional Eu representation, which supports two topologically distinct candidate configurations: a chiral state with |C_tot| = 6 and a helical state with a nontrivial Z_2 invariant in class DIII, \u03bd_DIII = 1. Our results establish Fermi-surface evolution as a means to control pairing and point to topological triplet superfluidity in ultracold atoms.",
+    "source": "arXiv",
+    "category": "cond-mat.supr-con",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.14288v1",
+    "published": "2026-12-09",
+    "score": 16,
+    "matched": [
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "doi:10.1103/rvrm-291g",
+    "title": "Tuning magnetic anisotropy and spin transport in an altermagnetic Janus Cr 2 TeSO monolayer with enhanced thermoelectric performance",
+    "authors": "Fei Wei, Shuting Wang, Chen Yang, Wenjun Zhang, Shishen Yan, Guangbing Han, Shishou Kang",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/rvrm-291g",
+    "published": "2026-12-08",
+    "score": 16,
+    "matched": [
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "doi:10.1063/5.0351026",
+    "title": "Valley-dependent spin polarization and anisotropic spin transport in two-dimensional altermagnetic Lieb-lattice semiconductor Fe2MoS4",
+    "authors": "Kangqi Sha, Hui Zeng, Jun Zhao",
+    "abstract": "Using first-principles calculations combined with Wannier-based tight-binding and semiclassical Boltzmann transport theory, we study the electronic, optical, and spin transport properties of the two-dimensional Lieb-lattice altermagnetic semiconductor Fe2MoS4. The monolayer is a stable altermagnetic semiconductor with a magnetic anisotropy energy of 0.356 meV and an out-of-plane easy axis. The opposite spin polarization and Berry curvature at the X and Y valleys lead to strong circular dichroism and anisotropic optical responses. We further show that uniaxial strain provides effective ways to tune the spin-valley properties and valley splitting. It is anticipated that an almost completely spin-polarized transport is obtained at a hole concentration of 0.05 holes per formula unit without the spin\u2013orbit coupling, and the spin-dependent conductivity exhibits strong in-plane anisotropy imposed by the altermagnetic symmetry. These results demonstrate that the Fe2MoS4 monolayer is a promising altermagnetic material for spintronic and valleytronic applications.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0351026",
+    "published": "2026-12-07",
+    "score": 16,
+    "matched": [
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.17830",
+    "title": "2D Hidden Altermagnets and Emergent Edge Altermagnetism",
+    "authors": "Guoli Wu, Xu Wang, Ying Dai, Baibiao Huang, Yandong Ma",
+    "abstract": "Hidden altermagnetism---compensating opposite sector-wise spin splittings globally--is an emerging frontier, yet its intrinsic realization and boundary unlocking in reduced dimensions remain elusive. Here, combining spin-group theory with tight-binding modeling, we formulate a real-space criterion that separates altermagnetic connectors from cross-sector sewing operations and thereby establish intrinsic two-dimensional (2D) hidden altermagnets within a monolayer. We further show that dimensional reduction acts as a selective symmetry filter: an exact crystal-plane rule determines whether an edge retains the connector, the sewing operation, or neither, with connector-only edges realizing emergent edge altermagnetism through spin-orbit coupling. A systematic classification across 1421 collinear spin space groups, 448 spin layer groups (143 hosting 2D hidden altermagnets), and 36 edge types (18 hosting edge altermagnets) reveals a general dimensional hierarchy of symmetry-selected magnetic states. Illustrated in monolayer FePS3, distinct edges drive spin currents or Edelstein spin accumulations, offering an electrical probe of boundary-selected magnetism.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.17830v1",
+    "published": "2026-12-11",
+    "score": 13,
+    "matched": [
+     "spin-orbit coupling",
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "doi:10.1103/1gqy-tvlz",
+    "title": "Band topology and symmetry-driven magneto-optical response in two-dimensional d -wave altermagnets with staggered spin-orbit coupling",
+    "authors": "Meysam Bagheri Tagani, Carmine Autieri, Wojciech Brzezicki",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/1gqy-tvlz",
+    "published": "2026-12-11",
+    "score": 10,
+    "matched": [
+     "spin-orbit coupling",
+     "altermagnet"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.16170",
+    "title": "Topological altermagnetism in K$_3$Fe$_2$Se$_4$",
+    "authors": "Takahiro Misawa, Kota Ido, Takashi Koretsune",
+    "abstract": "Altermagnets, collinear antiferromagnets whose electronic bands show momentum-dependent spin splitting without spin-orbit coupling, have attracted much interest because they exhibit ferromagnet-like responses despite zero net magnetization. Since they are defined without spin-orbit coupling, whereas topological insulators usually rely on it, altermagnets seem incompatible with topological insulating states. Here, by ab initio calculations, we show that the block-type antiferromagnet K$_3$Fe$_2$Se$_4$, in its collinear limit, hosts both altermagnetism and nontrivial band topology characterized by a quantized spin-resolved Zak phase. A key to realizing this coexistence is the emergent spin-polarized Su-Schrieffer-Heeger chain induced by the block-type antiferromagnetic order. Consequently, spin-polarized edge states appear when the chains are cut at the long Fe-Fe bonds. We confirm that the spin splitting and edge states remain nearly unchanged under the experimentally observed canting. Our findings identify collinear block order as a route to the coexistence of nontrivial band topology and altermagnetism.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.16170v1",
+    "published": "2026-12-10",
+    "score": 10,
+    "matched": [
+     "spin-orbit coupling",
+     "topological insulator",
+     "altermagnet"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.18929",
+    "title": "Surface $p$-wave magnetism in Mn$_5$Si$_3$",
+    "authors": "Jaafar N. Ansari, Taikang Chen, Clara K. Geschner, Jan Priessnitz, Rodrigo Jaeschke-Ubiergo, Colin Lange, Anna Birk Hellenes, Johannes Mitscherling, Jairo Sinova, Rafael Gonzalez-Hernandez, Libor \u0160mejkal",
+    "abstract": "Antiferromagnets with parity-time-reversal PT symmetry constitute an abundant class of magnetic materials. However, PT symmetry enforces Kramers spin degeneracy, seemingly precluding unconventional spin-splitting phenomena. This limitation was recently addressed through the prediction of altermagnetic surface states on collinear antiferromagnets, featuring broken time-reversal symmetry and even-parity $d$-, $g$-, and $i$-wave spin polarization. Here, we predict a distinct class of surface states in noncollinear antiferromagnets, characterized by preserved time-reversal symmetry and odd-parity $p$-wave spin polarization. Combining spin-group theory with first-principles calculations, we demonstrate this phenomenon on the (001) surface of the antiferromagnet Mn$_5$Si$_3$. We construct a slab geometry in which Kramers degeneracy is lifted at the surface while the combined time-reversal-translation Tt symmetry is preserved, giving rise to $p$-wave surface magnetism. As an experimentally accessible signature of this phenomenon, we predict a large nonrelativistic surface Edelstein effect, which can be readily detected using magneto-optical techniques.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.18929v1",
+    "published": "2026-12-11",
+    "score": 9,
+    "matched": [
+     "parity",
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.14883",
+    "title": "Microscopic Origin of Avoided Crossings and Tunable Spin Hall Response in Bilayer Altermagnet Ni2I4",
+    "authors": "Ajit Singh Jhala, Poorva Singh",
+    "abstract": "We investigate bilayer Ni2I4 as a compensated A-type altermagnet using first-principles calculations, spin-group symmetry analysis, and a symmetry-constrained multiorbital Slater-Koster model. First-principles total-energy calculations reveal that the A-type antiferromagnetic (AFM) configuration is energetically favored among the magnetic configurations considered. In the absence of spin-orbit coupling (SOC), the antiunitary spin-group operation TC2(110) enforces degeneracy along the Gamma-M diagonals of the Brillouin zone while allowing nonrelativistic spin splitting along Gamma-X and Gamma-Y. Along these spin-split directions, orbital-resolved first-principles calculations reveal avoided crossings involving hybridized Ni 3d_xy, 3d_xz, and 3d_yz states and I 5p_x and 5p_y states. A Slater-Koster model fitted to the Gamma-X dispersion reproduces the avoided crossings, while the corresponding Gamma-Y bands follow from symmetry without independent refitting. The avoided crossings originate from interlayer hybridization. Staggered exchange modifies the orbital character of the electronic states, producing different effective couplings and unequal gaps in the two spin channels. We verify the interlayer origin of the gaps by varying the interlayer hopping strength in the tight-binding model and the layer separation in first-principles calculations. Compression enhances the spin-resolved gaps, while increasing the layer separation suppresses them. With SOC, the relativistic magnetic symmetry forbids a net linear anomalous Hall response while allowing a finite spin Hall response. Wannier-based calculations show that the spin Hall conductivity sigma_xy is strongly enhanced upon lowering the Fermi level.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.14883v1",
+    "published": "2026-12-09",
+    "score": 9,
+    "matched": [
+     "spin-orbit coupling",
+     "altermagnet"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.16304",
+    "title": "Generalized quantum geometric rectifier with auxiliary fields",
+    "authors": "Timsy T. Lin, Zhi-Chun Ouyang, Jin-Xin Hu, K. T. Law",
+    "abstract": "Quantum geometry (QG) has attracted widespread attention in recent years due to its rich physical properties. In intrinsic transport, it characterizes how current responds to electric and optical fields. In this work, we extend the conventional QG parameter space by defining generalized quantum geometry (G-QG). This enables the generation of transport signals for a richer set of physical quantities. Specifically, we characterize the fingerprints of different altermagnetic orders using rectification. Meanwhile, first-principles calculations demonstrate that an appropriately chosen rectification construction can also reveal crystalline symmetries. Finally, we discuss the utility of G-QG-based rectification in identifying magnetic symmetry along with evaluating spin and orbital magnetization contributions in symmetry-protected Weyl semimetals. These results highlight the importance of establishing G-QG as a design principle for rectifiers capable of detecting internal properties across multiple systems.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.16304v1",
+    "published": "2026-12-10",
+    "score": 8,
+    "matched": [
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.16484",
+    "title": "Symmetry-driven Multipiezo Effect with Five Coexisting Responses in Janus Cr2XYO Altermagnets",
+    "authors": "Kai Cheng, Liuzhen He, Sandong Guo, Yan Su, Xue Jiang, Jijun Zhao",
+    "abstract": "First-principles calculations show that Janus Cr2XYO (X/Y = S, Se, Te) monolayers, which are thermally, dynamically, and mechanically stable and retain the Neel antiferromagnetic order together with the nonrelativistic spin splitting, combine five responses, namely piezovalley, piezomagnetism, piezoelectricity, piezomagneto-optics, and piezo-Hall, all governed by a single uniaxial strain. The C4zT symmetry of the P4'm'm magnetic space group keeps the X and Y valleys degenerate, and the uniaxial strain removes this symmetry and produces a valley polarization of up to 272 meV in Cr2STeO. With hole doping, the same strain saturates the net magnetization at 0.02 uB per unit cell in Cr2SeTeO, the saturation efficiency being governed by the valence-band spin splitting (767 meV) rather than by the valley polarization alone. Janus formation breaks the out-of-plane mirror and spatial-inversion symmetries, yielding an intrinsic out-of-plane polarization with e31 = 90.26 pC/m and d31 = 0.81 pm/V in Cr2STeO. Most importantly, the diagonal mirror and C4zT forbid both the magneto-optical and anomalous Hall channels at zero strain; uniaxial strain lowers the magnetic group to Pm'm'2 and opens both channels, with polar Kerr rotations of 44.9-63.6 mdeg and anomalous Hall conductivities of 151-302 S cm-1. Because all five responses originate from the same symmetry breaking, they are programmable along a single strain path.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.16484v1",
+    "published": "2026-12-10",
+    "score": 8,
+    "matched": [
+     "altermagnet"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "arxiv:2612.16164",
+    "title": "Experimental Bias-tunable Thermal Rectification in an Al/Mo/n-Si Schottky Heterostructure",
+    "authors": "Ali Sarikhani, Gregory E. Hilmas, David W. Lipke, Douglas E. Wolfe, Stefano Curtarolo, Shen J. Dillon, Ahmad Mirzaei, Yew San Hor, William G. Fahrenholtz",
+    "abstract": "Controlling direction-dependent heat transport in solid-state heterostructures can be useful for thermal rectification or bias-tunable thermal management. Here, direction-dependent thermal transport was examined in an Al/Mo/n-Si Schottky junction. The structure consisted of an approximately 3 \u03bcm thick Al layer and an approximately 300 nm Mo layer deposited on a 0.5 mm thick n-type Si wafer. Room-temperature electrical measurements demonstrated rectifying behavior of the metal/semiconductor heterostructure with strong asymmetry between forward and reverse directions. Here, the forward direction corresponds to the polarity that reduces the Schottky barrier for majority-carrier transport across the Mo/n-Si junction (negative on n-Si and positive on Al), whereas the reverse direction corresponds to the opposite polarity. The average electrical resistivity was about 4 times higher in the reverse direction than in the forward direction. Without electrical bias, the heterostructure exhibited partial thermal rectification, with both the apparent thermal conductivity and the apparent thermal diffusivity being ~15% lower for the case that heat flowed from Al side to Si side than for the opposite heat flow. Moreover, the apparent thermal diffusivity for unbiased Al-to-Si heat transfer was ~20% lower than that measured for forward-biased Si-to-Al heat transfer, indicating an additional reduction in apparent thermal diffusivity relative to the forward-biased condition. The heterostructure also exhibited a negative effective Seebeck coefficient of ~-12 \u03bcV/K, consistent with a heavily doped n-type-Si-based thermoelectric response. These results show that asymmetric metal/semiconductor heterostructures can exhibit measurable direction-dependent thermal transport and that heat transfer with electrical bias provides an additional means to modulate this behavior.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.16164v1",
+    "published": "2026-12-10",
+    "score": 7,
+    "matched": [
+     "heterostructure",
+     "resist",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1063/5.0354010",
+    "title": "Impact of diamond substrate on bias dependent Joule heating in AlGaN/GaN HEMTs via thermoreflectance imaging",
+    "authors": "F. Vasquez-Aza, J. S. Lundh, D. A. Francis, Ethan A. Scott, Patrick E. Hopkins, M. J. Tadjer, G. Pavlidis",
+    "abstract": "As GaN-based transistors are pushed toward higher powers, the efficient removal of heat becomes the fundamental bottleneck for device miniaturization. Previous studies have demonstrated the superior thermal performance of diamond substrates (4\u00d7 greater than SiC) when integrated in AlGaN/GaN high electron mobility transistors (HEMTs). The thermal resistance, however, is typically benchmarked under a fully open channel bias, which does not always correspond to the true heating profile. This study leverages wide-field thermoreflectance imaging to experimentally quantify the thermal resistance of GaN HEMTs on SiC and diamond substrates. In contrast to single point measurements, thermoreflectance enables thermal mapping of the entire channel to directly locate and quantify the peak temperature. While the GaN-on-diamond HEMT remains superior under all biasing modes, the thermal advantage is attenuated by \u224810 points when transitioning from an open channel (90% of ID,Sat) to partial pinch-off (30% of ID,Sat). The results demonstrate that the substrate thermal conductivity has less impact on the thermal resistance when the heat source is confined and causes the peak temperature to significantly increase. Furthermore, the thermoreflectance results are compared to gate resistance thermometry and reveal that the gate temperature can underpredict the peak temperature by 79.4% under partial pinch-off (due to a lateral shift in the hotspot). The discrepancy between the peak temperature and gate metal can further exacerbate the benchmarking of the device's transient thermal performance. Overall, thermoreflectance imaging offers excellent spatial resolution to detect changes in the Joule heating profile of GaN HEMTs when biased under extreme fields.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0354010",
+    "published": "2026-12-07",
+    "score": 5,
+    "matched": [
+     "resist",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1021/acs.nanolett.6c05107",
+    "title": "Realizing All-Momentum Spin Splitting with a Switchable Spin Orientation in Conventional Antiferromagnets via Alternating Interfacial Potentials",
+    "authors": "Jinyu Bu, Wenhua Zhang, Xingxing Li",
+    "abstract": "Conventional antiferromagnets (AFMs) exhibit unique advantages for spintronic applications except for the lack of spin splitting. Altermagnets mitigate such limitation with nonrelativistic spin splitting but only in certain directions. Achieving spin splitting across the entire momentum space in AFMs is highly desired. Here, we propose that all-momentum spin splitting with a controllable spin polarization direction in AFMs can be realized by lifting the magnetic sublattice degeneracy of the AFMs via substrate-induced alternating interfacial potentials. The idea is theoretically confirmed by the AFM MnPTe3 monolayer deposited on a nonmagnetic breathing-kagome Nb3TeCl7 substrate. First-principles calculations reveal that the spin splitting within the AFM MnPTe3 layer extends across the entire momenta. Furthermore, the spin polarization direction of band edges can be reversed by activating the breathing transformation of the substrate or by sliding the MnPTe3 layer. Our results establish substrate-engineered interfacial potential as an effective strategy for achieving all-momentum and switchable spin splitting in AFMs.",
+    "source": "Nano Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1021/acs.nanolett.6c05107",
+    "published": "2026-12-11",
+    "score": 4,
+    "matched": [
+     "altermagnet"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.14666",
+    "title": "Chirality-selective boundary modes of topological altermagnons in a Su--Schrieffer--Heeger square lattice",
+    "authors": "Changhyeok Kim, Kyoung-Min Kim, Hee Chul Park",
+    "abstract": "Magnons in altermagnets, or ``altermagnons,'' have chirality-split bands, so that magnons of a chosen chirality can be selected. For topological boundary modes to share this advantage, the boundary must be chirality-selective, hosting a single chirality at each energy. Here we realize topological altermagnons by introducing a two-dimensional Su--Schrieffer--Heeger dimerization into a square-lattice altermagnet, and determine which of their boundaries are chirality-selective. The dimerization tunes the sign and magnitude of the $d$-wave magnon splitting and, when the intercell exchange dominates and the bulk is gapped, yields a topological phase in which each chirality sector forms an obstructed atomic limit with in-gap edge and corner modes. Edges and corners facing the lattice diagonals can be chirality-selective, whereas those aligned with the lattice axes are forced by symmetry to host both chiralities. Invariants that ignore chirality, such as the second Stiefel--Whitney number, miss this phase, so that chirality-resolved invariants are required to diagnose it.",
+    "source": "arXiv",
+    "category": "cond-mat.mes-hall",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.14666v1",
+    "published": "2026-12-09",
+    "score": 4,
+    "matched": [
+     "altermagnet"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ]
+ }
+}
