@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
  "period": "2026-12-08 to 2026-12-15",
- "total": 28,
+ "total": 30,
  "topic_order": [
   "MBE Growth of Superconductors",
   "Superconductor-Semiconductor Interfaces",
@@ -157,6 +157,28 @@
    }
   ],
   "Josephson and Proximity Effects": [
+   {
+    "id": "doi:10.1063/5.0335942",
+    "title": "Multilayer Nb/NbN and Nb/TiN three-dimensional nanobridge weak links and dc SQUIDs",
+    "authors": "Giuseppe Colletta, Susan Johny, Hua Feng, Mohammed Alkhalidi, Jonathan A. Collins, Martin Weides",
+    "abstract": "We report the realization of multilayer three-dimensional nanobridge weak links based on Nb/NbN and Nb/TiN superconducting stacks fabricated using electron beam lithography and chlorine based dry etching. In this architecture, a high resistivity nitride layer defines the geometrical weak link, while the top Nb layer sets the overall critical temperature and film quality of the stack. The process does not rely on focused ion beam milling or oxide tunnel barriers, and simulations indicate that the multilayer design allows the proximity effect in the weak link to be tailored. The devices are integrated into dc SQUIDs, which show periodic flux modulation of the critical current, confirming two-junction interference; the modulation depth is about 20% for Nb/TiN and 5% for Nb/NbN and is governed mainly by the junction asymmetry. By combining material selectivity with a three-dimensional variable thickness geometry, this multilayer approach provides a barrier-free, FIB-free route to weak-link Josephson junctions and offers additional degrees of freedom for engineering the junction critical current and current phase relation. We discuss the parameter spread and the non-idealities that currently limit device uniformity.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0335942",
+    "published": "2026-12-14",
+    "score": 15,
+    "matched": [
+     "electron beam lithography",
+     "resist",
+     "josephson junction",
+     "proximity effect",
+     "squid",
+     "critical current"
+    ],
+    "watched": [],
+    "featured": true
+   },
    {
     "id": "arxiv:2612.21144",
     "title": "Feedback-induced bistability at an Andreev parity crossing in a quantum-dot Josephson junction",
@@ -475,6 +497,24 @@
     ],
     "watched": [],
     "featured": true
+   },
+   {
+    "id": "doi:10.1063/5.0365935",
+    "title": "Hybrid-integrated zero-bias Schottky detector on a silicon terahertz waveguide",
+    "authors": "Bingnan Yan, Xuecou Tu, Shuyu Zhou, Yunjie Rui, Dingxuan Gu, Zhanzhang Mai, Baoran Lai, Hongshan Jing, Yuxuan Zhang, Qingyuan Zhao, Labao Zhang, Xiaoqing Jia, Jian Chen, Lin Kang, Peiheng Wu",
+    "abstract": "Integrated terahertz (THz) circuits require low-loss guided-wave transport and efficient interfaces between dielectric waveguides and deeply subwavelength active devices. However, the substantial mismatch in modal size, field distribution, and impedance remains a fundamental challenge for heterogeneous integration. Here, we demonstrate a hybrid-integrated zero-bias Schottky detector in which a separately fabricated InP-based InGaAs Schottky barrier diode is face-down integrated with a high-resistivity silicon rib waveguide using an on-waveguide Au antenna coupler. The antenna couples to the evanescent field of the TM-like guided mode and transforms the distributed guided field into a localized differential THz excitation across a microscale gap. Benefiting from its mode selective characteristics and tight field confinement, the coupler effectively focuses energy into a deep-subwavelength region, ensuring optimal mode matching with the dimensions of the active diode. By enabling independent fabrication and optimization of the passive waveguide and the active device, this hybrid architecture provides a valuable approach toward heterogeneous integration of active electronic functionalities with THz waveguide photonics.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0365935",
+    "published": "2026-12-14",
+    "score": 5,
+    "matched": [
+     "resist",
+     "biAs"
+    ],
+    "watched": [],
+    "featured": false
    },
    {
     "id": "arxiv:2612.20731",
