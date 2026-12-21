@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
  "period": "2026-12-14 to 2026-12-21",
- "total": 66,
+ "total": 70,
  "topic_order": [
   "MBE Growth of Superconductors",
   "Superconductor-Semiconductor Interfaces",
@@ -432,6 +432,44 @@
     "featured": false
    }
   ],
+  "Planar Josephson Junctions": [
+   {
+    "id": "doi:10.1103/s8yg-g2jd",
+    "title": "Magnetic-Free Quantum Interference and Universal Josephson Diode Effect Driven by Superfluid Momentum",
+    "authors": "Haowei Ye, Wenxue He, Kaixuan Fan, Yingpeng Zhang, Shijin Li, Yu Pan, Dechao Geng, Fan Yang, Kenji Watanabe, Takashi Taniguchi, Hechen Ren",
+    "abstract": "Josephson quantum interference has hitherto been tethered to magnetic fields. Moreover, the Josephson diode effect (JDE) is often deemed anomalous and tied to broken symmetries in exotic phases. In planar Josephson junctions made with Bi 2 O 2 Se and bilayer graphene, we show that the JDE is a natural extension of the Josephson effect achievable through a universal mechanism. We replace magnetic fields with current-induced superfluid momentum generated in high-kinetic-inductance superconducting leads. This enables all-electric quantum interference and provides a magnetic-free, phase-sensitive probe for novel materials with unconventional superconductivity.",
+    "source": "Physical Review Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/s8yg-g2jd",
+    "published": "2026-12-21",
+    "score": 13,
+    "matched": [
+     "planar josephson",
+     "planar josephson junction",
+     "josephson junction"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
+    "id": "doi:10.1103/jxlp-vh8g",
+    "title": "Deterministic control of photon-number probabilities via phase-controlled quantum interference",
+    "authors": "Sang Kyu Kim, Eduardo Zubizarreta Casalengua, Yeji Sim, Friedrich Sbresny, Carolin Calcagno, Hubert Riedl, Jonathan J. Finley, Elena del Valle, Carlos Ant\u00f2n-Solanas, Kai M\u00fcller, Lukas Hanschke",
+    "abstract": "",
+    "source": "Physical Review Research",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/jxlp-vh8g",
+    "published": "2026-12-21",
+    "score": 6,
+    "matched": [
+     "phase-controlled"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ],
   "Single Junction and Sn-Based Devices": [
    {
     "id": "arxiv:2612.25387",
@@ -625,6 +663,40 @@
      "heterostructure",
      "proximity effect",
      "magnetic proximity"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1103/bp2v-9tmt",
+    "title": "Synchronization of Bloch oscillations in array of parallel Josephson junctions",
+    "authors": "R. Shaikhaidarov, R. Hussain, V. N. Antonov, E. Il\u201dichev",
+    "abstract": "",
+    "source": "Physical Review Applied",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/bp2v-9tmt",
+    "published": "2026-12-21",
+    "score": 6,
+    "matched": [
+     "josephson junction"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1103/3sm5-7rzm",
+    "title": "Proximity effects of chiral magnetization on transition metal dichalcogenide monolayers",
+    "authors": "V. N. Mantsevich, I. S. Krivenko, D. S. Smirnov",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/3sm5-7rzm",
+    "published": "2026-12-21",
+    "score": 6,
+    "matched": [
+     "proximity effect"
     ],
     "watched": [],
     "featured": false
@@ -885,6 +957,26 @@
   ],
   "Altermagnets and Novel Heterostructures": [
    {
+    "id": "doi:10.1103/xy7y-5dtq",
+    "title": "Full gate-voltage control of a parity-protected superconducting qubit with an altermagnetic Josephson junction",
+    "authors": "Guo-Liang Guo",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/xy7y-5dtq",
+    "published": "2026-12-21",
+    "score": 24,
+    "matched": [
+     "josephson junction",
+     "parity",
+     "altermagnet",
+     "altermagnetic"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
     "id": "arxiv:2612.23394",
     "title": "Wide-field two-colour magneto-optical microscopy of altermagnetic domains in \u03b1-MnTe",
     "authors": "Oliver J. Amin, Michal Hubert, Elisa M. Dawa, Ivan Soldatov, Jan Dzian, Alfred Dal Din, Andrew W. Rushforth, Richard P. Campion, Libor \u0160mejkal, Tomas Jungwirth, Kevin W. Edmonds, Rudolf Sch\u00e4fer, Dominik Kriegner, Martin Veis, Peter Wadley",
@@ -1143,6 +1235,23 @@
     "featured": true
    },
    {
+    "id": "doi:10.1103/y9kp-h9x9",
+    "title": "Resonant diffraction and photoemission inconsistent with altermagnetism in epitaxial RuO 2 films",
+    "authors": "Benjamin Z. Gregory, Neha Wadehra, Shuyuan Zhang, Yi Wu, Samuel Poage, J\u00f6rg Strempfer, Asish K. Kundu, Anil Rajapitamahuni, Elio Vescovo, Anita Verma, Bet\u00fcl Pamuk, Jacob Ruf, Hari Nair, Nathaniel J. Schreiber, Kaveh Ahadi, Kyle M. Shen, Darrell G. Schlom, Andrej Singer",
+    "abstract": "",
+    "source": "Physical Review B",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1103/y9kp-h9x9",
+    "published": "2026-12-21",
+    "score": 8,
+    "matched": [
+     "altermagnet"
+    ],
+    "watched": [],
+    "featured": true
+   },
+   {
     "id": "doi:10.1103/snky-z4nv",
     "title": "Collective relaxation eigenmodes and anisotropic magnon thermal transport in \u03b1 -MnTe",
     "authors": "Rui-Jie Yao, Lei Wang, Bo-Ye Sun",
@@ -1203,40 +1312,6 @@
     "kind": "journal",
     "url": "https://doi.org/10.1103/rqfd-9nvc",
     "published": "2026-12-17",
-    "score": 8,
-    "matched": [
-     "altermagnet"
-    ],
-    "watched": [],
-    "featured": true
-   },
-   {
-    "id": "doi:10.1103/nydf-85lg",
-    "title": "Stripe-ordered altermagnetism emerging from correlation-driven spin density wave instability",
-    "authors": "Zenghui Fan, Jingyao Meng, Tianxing Ma",
-    "abstract": "",
-    "source": "Physical Review B",
-    "category": "",
-    "kind": "journal",
-    "url": "https://doi.org/10.1103/nydf-85lg",
-    "published": "2026-12-17",
-    "score": 8,
-    "matched": [
-     "altermagnet"
-    ],
-    "watched": [],
-    "featured": true
-   },
-   {
-    "id": "arxiv:2612.23730",
-    "title": "Terahertz-induced conversion of a $PT$-symmetric antiferromagnet into an oscillating altermagnet",
-    "authors": "Nurhaliza Jalil, Tasrief Surungan, Ahmad R. T. Nugraha",
-    "abstract": "Opposite spins can share the same band energy in a collinear antiferromagnet even though the local magnetic moments are large. When inversion exchanges the two magnetic sublattices, a terahertz pulse can lift this degeneracy by displacing the ions. We derive a symmetry rule that identifies which field directions and lattice vibrations produce a splitting that changes sign across momentum space, the defining band signature of an altermagnet. The frequency-dependent response contains a direct electronic contribution and a resonant contribution from infrared-active vibrations. In a tight-binding model of a buckled square layer, a pulse at 5~THz with a peak field of 0.7~MV/cm produces a valence-band splitting of 74~meV that reverses every 100~fs. Simulated spin-resolved photoemission follows this reversal. In a honeycomb layer, rotating the in-plane polarization rotates the splitting pattern in the opposite direction through half the angle. For a hole-doped square layer, a single obliquely incident pulse can both displace the ions and drive the carriers. Their correlated motion produces a rectified spin current whose phonon contribution changes sign across resonance.",
-    "source": "arXiv",
-    "category": "cond-mat.mes-hall",
-    "kind": "arxiv",
-    "url": "https://arxiv.org/abs/2612.23730v1",
-    "published": "2026-12-15",
     "score": 8,
     "matched": [
      "altermagnet"
