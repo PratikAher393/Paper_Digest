@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-29",
+ "period": "2026-12-22 to 2026-12-29",
+ "total": 3,
+ "topic_order": [
+  "MBE Growth of Superconductors",
+  "Superconductor-Semiconductor Interfaces",
+  "Nanowire Selective Area and Template-Assisted Growth",
+  "Nanofabrication and Cleanroom Processes",
+  "Germanium and Sn-Ge Epitaxy",
+  "Planar Josephson Junctions",
+  "Single Junction and Sn-Based Devices",
+  "Josephson and Proximity Effects",
+  "Majorana and Topological Superconductivity",
+  "Altermagnets and Novel Heterostructures",
+  "Watched authors"
+ ],
+ "topics": {
+  "Altermagnets and Novel Heterostructures": [
+   {
+    "id": "doi:10.1063/5.0361835",
+    "title": "Current enhancement in corrugated IGZO transistors enabled by bias-sputtered SiO2 passivation",
+    "authors": "Taewon Seo, Seongmin Bae, Seongmin Park, Junpyo Lee, Dae-Hwan Kang, Yoonyoung Chung",
+    "abstract": "Increasing the drain current of amorphous In\u2013Ga\u2013Zn\u2013O (IGZO) transistors without enlarging the device footprint is important for high-density integrated electronics. Here, we demonstrate corrugated IGZO transistors fabricated by directly etching an insulating quartz substrate and passivating the etched surface with an ultrathin SiO2 layer deposited by substrate bias-assisted sputtering. This approach eliminates the need for a separately patterned structural layer, while the passivation substantially reduces the etch-induced surface roughness and improves the insulation characteristics. The 4 \u03bcm-deep corrugated transistors exhibit approximately 1.8 times the drain current of planar transistors within the same footprint, consistent with the geometric increase in effective channel width. The corrugated transistors show field-effect mobilities and threshold voltages similar to those of planar transistors, with a modest increase in subthreshold swing. Under positive and negative bias stress at gate-dielectric electric fields of 1.0\u20132.0 MV/cm for 1,000 s, the corrugated and planar transistors exhibit similar mean threshold-voltage shifts. These results demonstrate that direct substrate corrugation combined with bias-sputtered SiO2 passivation provides an effective route for current enhancement in oxide-semiconductor transistors.",
+    "source": "Applied Physics Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1063/5.0361835",
+    "published": "2026-12-28",
+    "score": 4,
+    "matched": [
+     "biAs"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "doi:10.1021/acs.nanolett.6c05008",
+    "title": "Multiple Types of Collinear Compensated Magnetism and Reconfigurable Anomalous Hall Transport via Symmetry Engineering",
+    "authors": "Wei Luo, Yee Sin Ang, Xiong-Xiong Xue",
+    "abstract": "Achieving reversible control over distinct compensated magnetic states is of fundamental importance for realizing reconfigurable magnetic and spintronic functionalities. Based on spin-group and magnetic-point-group symmetry analyses combined with first-principles calculations, we propose a strategy for controlling magnetic states and anomalous Hall transport through the cooperative manipulation of interlayer stacking and spin order. Using Janus bilayer Mn2P2Se3S3 as a platform, the interplay between interlayer stacking and spin degrees of freedom enables the controlled realization and interconversion of three distinct zero-net-moment magnetic states: altermagnetism (AM), fully compensated ferrimagnetism (fFIM), and type-IV magnetism (IV-M). Furthermore, the interplay between magnetic-state transitions and in-plane Ne\u0301el-vector rotation enables the reconfiguration of the magnetic point-group symmetry, resulting in switchable anomalous Hall conductivity and well-defined angular dependence. Our work demonstrates the coordinated control of magnetic order and the anomalous Hall effect, providing a basis for exploring zero-net-moment systems through symmetry engineering.",
+    "source": "Nano Letters",
+    "category": "",
+    "kind": "journal",
+    "url": "https://doi.org/10.1021/acs.nanolett.6c05008",
+    "published": "2026-12-23",
+    "score": 4,
+    "matched": [
+     "altermagnet"
+    ],
+    "watched": [],
+    "featured": false
+   },
+   {
+    "id": "arxiv:2612.37180",
+    "title": "Deterministic multiferroics via Higgs-like trilinear coupling",
+    "authors": "Jiawei Huang, Yifan Gao, Fei Yang, Runzhang Xu, Sang-Wook Cheong, Wenhui Duan, Junwei Liu",
+    "abstract": "In multiferroics, deterministically reversing spins with electric fields or strain, and vice versa, requires locking the relative signs of magnetization and real-space ferroic orders, yet symmetry strictly forbids their bilinear coupling even when they share a microscopic origin. Here, inspired by the Higgs mechanism, we propose a symmetry-compensation principle and identify antiferromagnetic (AFM) order as the essential mediator. The dual transformation property of AFM order under time reversal and crystal pairing symmetries converts the forbidden bilinear into a sign-locking trilinear invariant and establishes a predictive correspondence between AFM orders and their allowed ferroic channels. This Higgs-like mechanism separates order coexistence from deterministic control, and further reveals an unexpected field-activated latent regime beyond conventional multiferroicity. Combining a systematic analysis spanning all 122 magnetic point groups with Landau theory and first-principles calculations, we identify 173 trilinear invariants and 1,236 magnetic-polarization/strain combinations for deterministic control, and explicitly demonstrate concrete coupling pathways in two-dimensional altermagnets and conventional AFMs. Together, our findings establish a universal route to converting AFMs into deterministically controllable multiferroics for advanced spintronics.",
+    "source": "arXiv",
+    "category": "cond-mat.mtrl-sci",
+    "kind": "arxiv",
+    "url": "https://arxiv.org/abs/2612.37180v1",
+    "published": "2026-12-22",
+    "score": 4,
+    "matched": [
+     "altermagnet"
+    ],
+    "watched": [],
+    "featured": false
+   }
+  ]
+ }
+}
